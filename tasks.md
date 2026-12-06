@@ -38,6 +38,13 @@ Tracking `decisions/2026-09-17 - Replacing FSIregulation.md with a validated cor
 - [ ] Flip the decision record to `Shipped` once this work is merged `[pending]`
 - [ ] Next cluster: model risk and AI governance, then operational resilience and third-party risk, UK, EU core `[pending]`
 
+## Add the UK, EU level 1 and New York cybersecurity references to the corpus (2026-12-06)
+
+- [x] 27 unmigrated references added to `specs/fsi/holding.yaml` `[completed]` — 17 CFR part 242; NY DFS Cybersecurity Resource Center and the 23 NYCRR Part 500 text; 19 EU level 1 texts on EUR-Lex (MiFID II, DORA and GDPR were already held); and a new United Kingdom jurisdiction with the FCA Handbook, PRA Rulebook, Takeover Code, FSMA 2000 and UK MAR. Every address tested 2026-12-06: the EUR-Lex ones answer HTTP 202 to a checker and are recorded `blocked`, the rest answer 200.
+- [x] Registry and schema extended to carry them `[completed]` — jurisdiction `UK`, four UK authorities, and the topic `artificial-intelligence` for the AI Act.
+- [x] The one dead reference repaired `[completed]` — the FinCEN advisory dated May 2020 in its address is FIN-2019-A003 of 9 May 2019, at a working address.
+- [x] These began as hand edits to `docs/FSIregulation.md` made on 2026-12-04, before the generated corpus was pulled. They were ported into `specs/fsi/` and the hand edits dropped. `make fsi-check` and `make check-links` pass.
+
 ## Open
 
 - [ ] `vision/` — not created. Nothing here is aspirational positioning yet, and an empty directory is a claim that isn't true `[pending]`

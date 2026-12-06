@@ -19,11 +19,12 @@ Machine-readable export: [`specs/fsi/export/corpus.json`](../specs/fsi/export/co
 
 | Jurisdiction | Instruments | Obligations | Obligations with a control | Unmigrated references |
 |---|---:|---:|---:|---:|
-| United States (federal) | 6 | 30 | 30 | 64 |
-| New York State | 0 | 0 | 0 | 3 |
-| European Union | 1 | 4 | 4 | 9 |
+| United States (federal) | 6 | 30 | 30 | 65 |
+| New York State | 0 | 0 | 0 | 5 |
+| European Union | 1 | 4 | 4 | 28 |
+| United Kingdom | 0 | 0 | 0 | 5 |
 
-Unmigrated reference links at their last check: 66 resolved, 9 refused automated checks, and 1 was dead.
+Unmigrated reference links at their last check: 75 resolved, 28 refused automated checks, and 0 were dead.
 
 ## Instruments
 
@@ -87,6 +88,7 @@ These entries were carried over from the link list this file used to be. They ar
 - [PCAOB — Auditing standards (applied in SOX Section 404 audits)](https://pcaobus.org/oversight/standards)
 - [FINRA — Rulebooks](https://www.finra.org/rules-guidance/rulebooks)
 - [MSRB — Rules](https://www.msrb.org/Rules-and-Interpretations/MSRB-Rules)
+- [Regulations M, SHO, ATS, AC, NMS and SBSR (17 CFR part 242)](https://www.ecfr.gov/current/title-17/chapter-II/part-242)
 
 #### Insurance
 
@@ -145,7 +147,7 @@ These entries were carried over from the link list this file used to be. They ar
 - [FinCEN — Statutes and regulations (Bank Secrecy Act)](https://www.fincen.gov/resources/statutes-regulations)
 - [FinCEN — Anti-Money Laundering Act of 2020](https://www.fincen.gov/anti-money-laundering-act-2020)
 - [FinCEN — Guidance on convertible virtual currencies (2019)](https://www.fincen.gov/sites/default/files/2019-05/FinCEN%20Guidance%20CVC%20FINAL%20508.pdf)
-- FinCEN — Virtual currency advisory (dated May 2020 in its address) — **dead link** (last checked 2026-09-18)
+- [FinCEN — Advisory on illicit activity involving convertible virtual currency (FIN-2019-A003)](https://www.fincen.gov/system/files/advisory/2019-05-10/FinCEN%20Advisory%20CVC%20FINAL%20508.pdf)
 - [U.S. Treasury — Terrorism and Illicit Finance](https://home.treasury.gov/policy-issues/terrorism-and-illicit-finance)
 - [OFAC — Sanctions programs](https://ofac.treasury.gov/)
 - [OCC — BSA/AML compliance](https://www.occ.gov/topics/supervision-and-examination/bsa/index-bsa.html)
@@ -173,25 +175,49 @@ These entries were carried over from the link list this file used to be. They ar
 - [NY DFS — BitLicense regulation (23 NYCRR Part 200)](https://govt.westlaw.com/nycrr/Browse/Home/NewYork/UnofficialNewYorkCodesRulesandRegulations?guid=I7444ce80169611e594630000845b8d3e)
 - [NY DFS — Guidance on listing virtual currencies (industry letter, 2023-11-15)](https://www.dfs.ny.gov/industry_guidance/industry_letters/il20231115_listing_virtual_currencies)
 
+#### Cybersecurity
+
+- [NY DFS — Cybersecurity Resource Center](https://www.dfs.ny.gov/industry_guidance/cybersecurity)
+- [NY DFS — Cybersecurity regulation (23 NYCRR Part 500), DFS's unofficial text of the November 2023 second amendment](https://www.dfs.ny.gov/cybersecurity/23-NYCRR-Part-500)
+
 ### European Union
 
 #### Banking
 
 - [EBA — Single Rulebook](https://www.eba.europa.eu/activities/single-rulebook)
 - [ECB — Banking Supervision](https://www.bankingsupervision.europa.eu/banking/html/index.en.html)
+- [CRR — Regulation (EU) No 575/2013 on prudential requirements for credit institutions](https://eur-lex.europa.eu/eli/reg/2013/575/oj/eng) — site refuses automated link checks
+- [CRD — Directive 2013/36/EU on access to the activity of credit institutions and their prudential supervision](https://eur-lex.europa.eu/eli/dir/2013/36/oj/eng) — site refuses automated link checks
 
 #### Capital markets
 
 - [ESMA — Databases and registers](https://www.esma.europa.eu/publications-and-data/databases-and-registers)
+- [MiFIR — Regulation (EU) No 600/2014 on markets in financial instruments](https://eur-lex.europa.eu/eli/reg/2014/600/oj/eng) — site refuses automated link checks
+- [MAR — Regulation (EU) No 596/2014 on market abuse](https://eur-lex.europa.eu/eli/reg/2014/596/oj/eng) — site refuses automated link checks
+- [EMIR — Regulation (EU) No 648/2012 on OTC derivatives, central counterparties and trade repositories](https://eur-lex.europa.eu/eli/reg/2012/648/oj/eng) — site refuses automated link checks
+- [CSDR — Regulation (EU) No 909/2014 on securities settlement and central securities depositories](https://eur-lex.europa.eu/eli/reg/2014/909/oj/eng) — site refuses automated link checks
+- [SFTR — Regulation (EU) 2015/2365 on transparency of securities financing transactions](https://eur-lex.europa.eu/eli/reg/2015/2365/oj/eng) — site refuses automated link checks
+- [Short Selling Regulation — Regulation (EU) No 236/2012](https://eur-lex.europa.eu/eli/reg/2012/236/oj/eng) — site refuses automated link checks
+- [Transparency Directive — Directive 2004/109/EC](https://eur-lex.europa.eu/eli/dir/2004/109/oj/eng) — site refuses automated link checks
+- [UCITS Directive — Directive 2009/65/EC](https://eur-lex.europa.eu/eli/dir/2009/65/oj/eng) — site refuses automated link checks
+- [AIFMD — Directive 2011/61/EU on alternative investment fund managers](https://eur-lex.europa.eu/eli/dir/2011/61/oj/eng) — site refuses automated link checks
+- [SFDR — Regulation (EU) 2019/2088 on sustainability-related disclosures](https://eur-lex.europa.eu/eli/reg/2019/2088/oj/eng) — site refuses automated link checks
 
 #### Insurance
 
 - [EIOPA — Regulation and policy](https://www.eiopa.europa.eu/browse/regulation-and-policy_en)
+- [Solvency II — Directive 2009/138/EC](https://eur-lex.europa.eu/eli/dir/2009/138/oj/eng) — site refuses automated link checks
+- [Insurance Distribution Directive — Directive (EU) 2016/97](https://eur-lex.europa.eu/eli/dir/2016/97/oj/eng) — site refuses automated link checks
 
 #### Payments & consumer protection
 
 - [EBA — Payment services and electronic money](https://www.eba.europa.eu/regulation-and-policy/payment-services-and-electronic-money)
 - [ECB — Payments & Markets](https://www.ecb.europa.eu/paym/html/index.en.html)
+- [PSD2 — Directive (EU) 2015/2366 on payment services](https://eur-lex.europa.eu/eli/dir/2015/2366/oj/eng) — site refuses automated link checks
+
+#### Digital assets
+
+- [MiCA — Regulation (EU) 2023/1114 on markets in crypto-assets](https://eur-lex.europa.eu/eli/reg/2023/1114/oj/eng) — site refuses automated link checks
 
 #### Operational resilience
 
@@ -201,3 +227,25 @@ These entries were carried over from the link list this file used to be. They ar
 #### Data protection
 
 - [GDPR — Regulation (EU) 2016/679, including Article 32 (security of processing)](https://eur-lex.europa.eu/eli/reg/2016/679/oj) — site refuses automated link checks
+
+#### Anti-money laundering & sanctions
+
+- [Anti-Money Laundering Regulation — Regulation (EU) 2024/1624, applies from 10 July 2027](https://eur-lex.europa.eu/eli/reg/2024/1624/oj/eng) — site refuses automated link checks
+- [Fourth Anti-Money Laundering Directive — Directive (EU) 2015/849](https://eur-lex.europa.eu/eli/dir/2015/849/oj/eng) — site refuses automated link checks
+
+#### Artificial intelligence
+
+- [AI Act — Regulation (EU) 2024/1689](https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng) — site refuses automated link checks
+
+### United Kingdom
+
+#### Banking
+
+- [PRA Rulebook](https://www.prarulebook.co.uk/)
+
+#### Capital markets
+
+- [FCA Handbook](https://handbook.fca.org.uk/)
+- [The Takeover Code](https://www.thetakeoverpanel.org.uk/the-code)
+- [Financial Services and Markets Act 2000](https://www.legislation.gov.uk/ukpga/2000/8/contents)
+- [UK Market Abuse Regulation — assimilated Regulation (EU) No 596/2014](https://www.legislation.gov.uk/eur/2014/596/contents)

@@ -27,6 +27,12 @@
           "publications.europa.eu"
         ]
       },
+      "UK": {
+        "name": "United Kingdom",
+        "publisher_hosts": [
+          "legislation.gov.uk"
+        ]
+      },
       "INTL": {
         "name": "International standard-setters",
         "publisher_hosts": []
@@ -198,6 +204,35 @@
         "jurisdiction": "EU",
         "hosts": [
           "eiopa.europa.eu"
+        ]
+      },
+      "uk-parliament": {
+        "name": "UK Parliament and HM Treasury",
+        "jurisdiction": "UK",
+        "hosts": [
+          "legislation.gov.uk"
+        ]
+      },
+      "fca": {
+        "name": "Financial Conduct Authority",
+        "jurisdiction": "UK",
+        "hosts": [
+          "fca.org.uk"
+        ]
+      },
+      "pra": {
+        "name": "Prudential Regulation Authority",
+        "jurisdiction": "UK",
+        "hosts": [
+          "prarulebook.co.uk",
+          "bankofengland.co.uk"
+        ]
+      },
+      "takeover-panel": {
+        "name": "Panel on Takeovers and Mergers",
+        "jurisdiction": "UK",
+        "hosts": [
+          "thetakeoverpanel.org.uk"
         ]
       }
     },
@@ -2642,17 +2677,20 @@
       }
     },
     {
-      "title": "FinCEN — Virtual currency advisory (dated May 2020 in its address)",
-      "url": "https://www.fincen.gov/sites/default/files/advisory/2020-05-04/FinCEN%20Advisory%20CVC%20May%202020.pdf",
+      "title": "FinCEN — Advisory on illicit activity involving convertible virtual currency (FIN-2019-A003)",
+      "url": "https://www.fincen.gov/system/files/advisory/2019-05-10/FinCEN%20Advisory%20CVC%20FINAL%20508.pdf",
       "authority": "fincen",
       "jurisdiction": "US",
       "topic": "aml",
       "kind": "guidance",
       "link": {
-        "status": "broken",
-        "checked": "2026-09-18",
-        "note": "Returns 404 and no replacement was found on FinCEN's advisories index. The document could not be identified, so it is kept as a dead reference rather than guessed at."
-      }
+        "status": "ok",
+        "checked": "2026-12-06",
+        "note": "Replaces an address dated May 2020 that returns 404. FinCEN's only advisory on convertible virtual currency is FIN-2019-A003 of 9 May 2019."
+      },
+      "replaces": [
+        "https://www.fincen.gov/sites/default/files/advisory/2020-05-04/FinCEN%20Advisory%20CVC%20May%202020.pdf"
+      ]
     },
     {
       "title": "U.S. Treasury — Terrorism and Illicit Finance",
@@ -2823,6 +2861,349 @@
         "checked": "2026-09-18",
         "note": "congress.gov refuses automated requests (HTTP 403). Section 802 is migrated as an instrument."
       }
+    },
+    {
+      "title": "Regulations M, SHO, ATS, AC, NMS and SBSR (17 CFR part 242)",
+      "url": "https://www.ecfr.gov/current/title-17/chapter-II/part-242",
+      "authority": "sec",
+      "jurisdiction": "US",
+      "topic": "capital-markets",
+      "kind": "regulation",
+      "link": {
+        "status": "ok",
+        "checked": "2026-12-06"
+      }
+    },
+    {
+      "title": "NY DFS — Cybersecurity Resource Center",
+      "url": "https://www.dfs.ny.gov/industry_guidance/cybersecurity",
+      "authority": "nydfs",
+      "jurisdiction": "US-NY",
+      "topic": "cybersecurity",
+      "kind": "portal",
+      "link": {
+        "status": "ok",
+        "checked": "2026-12-06"
+      }
+    },
+    {
+      "title": "NY DFS — Cybersecurity regulation (23 NYCRR Part 500), DFS's unofficial text of the November 2023 second amendment",
+      "url": "https://www.dfs.ny.gov/cybersecurity/23-NYCRR-Part-500",
+      "authority": "nydfs",
+      "jurisdiction": "US-NY",
+      "topic": "cybersecurity",
+      "kind": "regulation",
+      "link": {
+        "status": "ok",
+        "checked": "2026-12-06"
+      }
+    },
+    {
+      "title": "CRR — Regulation (EU) No 575/2013 on prudential requirements for credit institutions",
+      "url": "https://eur-lex.europa.eu/eli/reg/2013/575/oj/eng",
+      "authority": "eu-legislature",
+      "jurisdiction": "EU",
+      "topic": "banking",
+      "kind": "regulation",
+      "link": {
+        "status": "blocked",
+        "checked": "2026-12-06",
+        "note": "EUR-Lex answers automated requests with HTTP 202 and a challenge page. The address loads in a browser."
+      }
+    },
+    {
+      "title": "CRD — Directive 2013/36/EU on access to the activity of credit institutions and their prudential supervision",
+      "url": "https://eur-lex.europa.eu/eli/dir/2013/36/oj/eng",
+      "authority": "eu-legislature",
+      "jurisdiction": "EU",
+      "topic": "banking",
+      "kind": "statute",
+      "link": {
+        "status": "blocked",
+        "checked": "2026-12-06",
+        "note": "EUR-Lex answers automated requests with HTTP 202 and a challenge page. The address loads in a browser."
+      }
+    },
+    {
+      "title": "MiFIR — Regulation (EU) No 600/2014 on markets in financial instruments",
+      "url": "https://eur-lex.europa.eu/eli/reg/2014/600/oj/eng",
+      "authority": "eu-legislature",
+      "jurisdiction": "EU",
+      "topic": "capital-markets",
+      "kind": "regulation",
+      "link": {
+        "status": "blocked",
+        "checked": "2026-12-06",
+        "note": "EUR-Lex answers automated requests with HTTP 202 and a challenge page. The address loads in a browser."
+      }
+    },
+    {
+      "title": "MAR — Regulation (EU) No 596/2014 on market abuse",
+      "url": "https://eur-lex.europa.eu/eli/reg/2014/596/oj/eng",
+      "authority": "eu-legislature",
+      "jurisdiction": "EU",
+      "topic": "capital-markets",
+      "kind": "regulation",
+      "link": {
+        "status": "blocked",
+        "checked": "2026-12-06",
+        "note": "EUR-Lex answers automated requests with HTTP 202 and a challenge page. The address loads in a browser."
+      }
+    },
+    {
+      "title": "EMIR — Regulation (EU) No 648/2012 on OTC derivatives, central counterparties and trade repositories",
+      "url": "https://eur-lex.europa.eu/eli/reg/2012/648/oj/eng",
+      "authority": "eu-legislature",
+      "jurisdiction": "EU",
+      "topic": "capital-markets",
+      "kind": "regulation",
+      "link": {
+        "status": "blocked",
+        "checked": "2026-12-06",
+        "note": "EUR-Lex answers automated requests with HTTP 202 and a challenge page. The address loads in a browser."
+      }
+    },
+    {
+      "title": "CSDR — Regulation (EU) No 909/2014 on securities settlement and central securities depositories",
+      "url": "https://eur-lex.europa.eu/eli/reg/2014/909/oj/eng",
+      "authority": "eu-legislature",
+      "jurisdiction": "EU",
+      "topic": "capital-markets",
+      "kind": "regulation",
+      "link": {
+        "status": "blocked",
+        "checked": "2026-12-06",
+        "note": "EUR-Lex answers automated requests with HTTP 202 and a challenge page. The address loads in a browser."
+      }
+    },
+    {
+      "title": "SFTR — Regulation (EU) 2015/2365 on transparency of securities financing transactions",
+      "url": "https://eur-lex.europa.eu/eli/reg/2015/2365/oj/eng",
+      "authority": "eu-legislature",
+      "jurisdiction": "EU",
+      "topic": "capital-markets",
+      "kind": "regulation",
+      "link": {
+        "status": "blocked",
+        "checked": "2026-12-06",
+        "note": "EUR-Lex answers automated requests with HTTP 202 and a challenge page. The address loads in a browser."
+      }
+    },
+    {
+      "title": "Short Selling Regulation — Regulation (EU) No 236/2012",
+      "url": "https://eur-lex.europa.eu/eli/reg/2012/236/oj/eng",
+      "authority": "eu-legislature",
+      "jurisdiction": "EU",
+      "topic": "capital-markets",
+      "kind": "regulation",
+      "link": {
+        "status": "blocked",
+        "checked": "2026-12-06",
+        "note": "EUR-Lex answers automated requests with HTTP 202 and a challenge page. The address loads in a browser."
+      }
+    },
+    {
+      "title": "Transparency Directive — Directive 2004/109/EC",
+      "url": "https://eur-lex.europa.eu/eli/dir/2004/109/oj/eng",
+      "authority": "eu-legislature",
+      "jurisdiction": "EU",
+      "topic": "capital-markets",
+      "kind": "statute",
+      "link": {
+        "status": "blocked",
+        "checked": "2026-12-06",
+        "note": "EUR-Lex answers automated requests with HTTP 202 and a challenge page. The address loads in a browser."
+      }
+    },
+    {
+      "title": "UCITS Directive — Directive 2009/65/EC",
+      "url": "https://eur-lex.europa.eu/eli/dir/2009/65/oj/eng",
+      "authority": "eu-legislature",
+      "jurisdiction": "EU",
+      "topic": "capital-markets",
+      "kind": "statute",
+      "link": {
+        "status": "blocked",
+        "checked": "2026-12-06",
+        "note": "EUR-Lex answers automated requests with HTTP 202 and a challenge page. The address loads in a browser."
+      }
+    },
+    {
+      "title": "AIFMD — Directive 2011/61/EU on alternative investment fund managers",
+      "url": "https://eur-lex.europa.eu/eli/dir/2011/61/oj/eng",
+      "authority": "eu-legislature",
+      "jurisdiction": "EU",
+      "topic": "capital-markets",
+      "kind": "statute",
+      "link": {
+        "status": "blocked",
+        "checked": "2026-12-06",
+        "note": "EUR-Lex answers automated requests with HTTP 202 and a challenge page. The address loads in a browser."
+      }
+    },
+    {
+      "title": "SFDR — Regulation (EU) 2019/2088 on sustainability-related disclosures",
+      "url": "https://eur-lex.europa.eu/eli/reg/2019/2088/oj/eng",
+      "authority": "eu-legislature",
+      "jurisdiction": "EU",
+      "topic": "capital-markets",
+      "kind": "regulation",
+      "link": {
+        "status": "blocked",
+        "checked": "2026-12-06",
+        "note": "EUR-Lex answers automated requests with HTTP 202 and a challenge page. The address loads in a browser."
+      }
+    },
+    {
+      "title": "Solvency II — Directive 2009/138/EC",
+      "url": "https://eur-lex.europa.eu/eli/dir/2009/138/oj/eng",
+      "authority": "eu-legislature",
+      "jurisdiction": "EU",
+      "topic": "insurance",
+      "kind": "statute",
+      "link": {
+        "status": "blocked",
+        "checked": "2026-12-06",
+        "note": "EUR-Lex answers automated requests with HTTP 202 and a challenge page. The address loads in a browser."
+      }
+    },
+    {
+      "title": "Insurance Distribution Directive — Directive (EU) 2016/97",
+      "url": "https://eur-lex.europa.eu/eli/dir/2016/97/oj/eng",
+      "authority": "eu-legislature",
+      "jurisdiction": "EU",
+      "topic": "insurance",
+      "kind": "statute",
+      "link": {
+        "status": "blocked",
+        "checked": "2026-12-06",
+        "note": "EUR-Lex answers automated requests with HTTP 202 and a challenge page. The address loads in a browser."
+      }
+    },
+    {
+      "title": "PSD2 — Directive (EU) 2015/2366 on payment services",
+      "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj/eng",
+      "authority": "eu-legislature",
+      "jurisdiction": "EU",
+      "topic": "payments-consumer",
+      "kind": "statute",
+      "link": {
+        "status": "blocked",
+        "checked": "2026-12-06",
+        "note": "EUR-Lex answers automated requests with HTTP 202 and a challenge page. The address loads in a browser."
+      }
+    },
+    {
+      "title": "MiCA — Regulation (EU) 2023/1114 on markets in crypto-assets",
+      "url": "https://eur-lex.europa.eu/eli/reg/2023/1114/oj/eng",
+      "authority": "eu-legislature",
+      "jurisdiction": "EU",
+      "topic": "digital-assets",
+      "kind": "regulation",
+      "link": {
+        "status": "blocked",
+        "checked": "2026-12-06",
+        "note": "EUR-Lex answers automated requests with HTTP 202 and a challenge page. The address loads in a browser."
+      }
+    },
+    {
+      "title": "Anti-Money Laundering Regulation — Regulation (EU) 2024/1624, applies from 10 July 2027",
+      "url": "https://eur-lex.europa.eu/eli/reg/2024/1624/oj/eng",
+      "authority": "eu-legislature",
+      "jurisdiction": "EU",
+      "topic": "aml",
+      "kind": "regulation",
+      "link": {
+        "status": "blocked",
+        "checked": "2026-12-06",
+        "note": "EUR-Lex answers automated requests with HTTP 202 and a challenge page. The address loads in a browser."
+      }
+    },
+    {
+      "title": "Fourth Anti-Money Laundering Directive — Directive (EU) 2015/849",
+      "url": "https://eur-lex.europa.eu/eli/dir/2015/849/oj/eng",
+      "authority": "eu-legislature",
+      "jurisdiction": "EU",
+      "topic": "aml",
+      "kind": "statute",
+      "link": {
+        "status": "blocked",
+        "checked": "2026-12-06",
+        "note": "EUR-Lex answers automated requests with HTTP 202 and a challenge page. The address loads in a browser."
+      }
+    },
+    {
+      "title": "AI Act — Regulation (EU) 2024/1689",
+      "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng",
+      "authority": "eu-legislature",
+      "jurisdiction": "EU",
+      "topic": "artificial-intelligence",
+      "kind": "regulation",
+      "link": {
+        "status": "blocked",
+        "checked": "2026-12-06",
+        "note": "EUR-Lex answers automated requests with HTTP 202 and a challenge page. The address loads in a browser."
+      }
+    },
+    {
+      "title": "FCA Handbook",
+      "url": "https://handbook.fca.org.uk/",
+      "authority": "fca",
+      "jurisdiction": "UK",
+      "topic": "capital-markets",
+      "kind": "portal",
+      "link": {
+        "status": "ok",
+        "checked": "2026-12-06"
+      }
+    },
+    {
+      "title": "PRA Rulebook",
+      "url": "https://www.prarulebook.co.uk/",
+      "authority": "pra",
+      "jurisdiction": "UK",
+      "topic": "banking",
+      "kind": "portal",
+      "link": {
+        "status": "ok",
+        "checked": "2026-12-06"
+      }
+    },
+    {
+      "title": "The Takeover Code",
+      "url": "https://www.thetakeoverpanel.org.uk/the-code",
+      "authority": "takeover-panel",
+      "jurisdiction": "UK",
+      "topic": "capital-markets",
+      "kind": "regulation",
+      "link": {
+        "status": "ok",
+        "checked": "2026-12-06"
+      }
+    },
+    {
+      "title": "Financial Services and Markets Act 2000",
+      "url": "https://www.legislation.gov.uk/ukpga/2000/8/contents",
+      "authority": "uk-parliament",
+      "jurisdiction": "UK",
+      "topic": "capital-markets",
+      "kind": "statute",
+      "link": {
+        "status": "ok",
+        "checked": "2026-12-06"
+      }
+    },
+    {
+      "title": "UK Market Abuse Regulation — assimilated Regulation (EU) No 596/2014",
+      "url": "https://www.legislation.gov.uk/eur/2014/596/contents",
+      "authority": "uk-parliament",
+      "jurisdiction": "UK",
+      "topic": "capital-markets",
+      "kind": "regulation",
+      "link": {
+        "status": "ok",
+        "checked": "2026-12-06"
+      }
     }
   ],
   "coverage": {
@@ -2831,19 +3212,25 @@
         "instruments": 6,
         "obligations": 30,
         "obligations_with_control": 30,
-        "unmigrated_references": 64
+        "unmigrated_references": 65
       },
       "US-NY": {
         "instruments": 0,
         "obligations": 0,
         "obligations_with_control": 0,
-        "unmigrated_references": 3
+        "unmigrated_references": 5
       },
       "EU": {
         "instruments": 1,
         "obligations": 4,
         "obligations_with_control": 4,
-        "unmigrated_references": 9
+        "unmigrated_references": 28
+      },
+      "UK": {
+        "instruments": 0,
+        "obligations": 0,
+        "obligations_with_control": 0,
+        "unmigrated_references": 5
       },
       "INTL": {
         "instruments": 0,
@@ -2870,9 +3257,9 @@
       }
     },
     "unmigrated_link_status": {
-      "ok": 66,
-      "blocked": 9,
-      "broken": 1
+      "ok": 75,
+      "blocked": 28,
+      "broken": 0
     },
     "obligations_without_control": []
   }

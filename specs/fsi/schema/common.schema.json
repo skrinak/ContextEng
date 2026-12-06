@@ -8,7 +8,7 @@
     "duration": {"type": "string", "pattern": "^P(?=[0-9])([0-9]+Y)?([0-9]+M)?([0-9]+D)?$"},
     "confidence": {"enum": ["high", "medium", "low"]},
     "status": {"enum": ["in_force", "enacted", "proposed", "not_enacted", "withdrawn", "repealed", "superseded", "guidance", "unverified"]},
-    "topic": {"enum": ["banking", "capital-markets", "insurance", "payments-consumer", "digital-assets", "stablecoins", "operational-resilience", "cybersecurity", "data-protection", "healthcare", "aml", "whistleblower", "recordkeeping"]},
+    "topic": {"enum": ["banking", "capital-markets", "insurance", "payments-consumer", "digital-assets", "stablecoins", "operational-resilience", "cybersecurity", "data-protection", "healthcare", "aml", "artificial-intelligence", "whistleblower", "recordkeeping"]},
     "verified": {
       "type": "object",
       "additionalProperties": false,

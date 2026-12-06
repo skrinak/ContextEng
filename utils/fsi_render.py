@@ -30,6 +30,7 @@ TOPIC_LABELS = {
     "data-protection": "Data protection",
     "healthcare": "Healthcare",
     "aml": "Anti-money laundering & sanctions",
+    "artificial-intelligence": "Artificial intelligence",
     "whistleblower": "Whistleblower programs",
     "recordkeeping": "Recordkeeping",
 }
