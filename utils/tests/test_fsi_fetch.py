@@ -111,8 +111,23 @@ def test_uk_legislation_cites_sections_and_schedules_and_never_emits_quoted_or_r
 def test_split_parts_respects_the_limit_and_loses_nothing() -> None:
     text = (FETCH / "ecfr.xml").read_text(encoding="utf-8") * 40
     parts = fsi_fetch.split_parts(text, limit=500)
-    assert all(len(part) <= 500 for part in parts)
-    assert "".join(parts).replace("\n", "").replace(" ", "") == text.replace("\n", "").replace(" ", "")
+    assert all(len(part.text) <= 500 for part in parts)
+    assert "".join(part.text for part in parts).replace("\n", "").replace(" ", "") == text.replace("\n", "").replace(" ", "")
+
+
+def test_a_part_carries_the_paragraphs_it_falls_under_and_breaks_at_a_new_top_level_paragraph() -> None:
+    text = (FETCH / "outline.txt").read_text(encoding="utf-8").strip()
+    parts = fsi_fetch.split_parts(text, limit=400)
+    assert [[line[:4].strip() for line in part.text.split("\n")] for part in parts] == [
+        ["(a)"], ["(b)", "(1)", "(2)"], ["(i)", "(ii)"], ["(h)", "(i)"],
+    ]
+    assert [part.context for part in parts] == [
+        [],
+        [],
+        ["(b) Every broker must preserve for a period of not less than three years:", "(2) Records of the following kinds:"],
+        [],
+    ]
+    assert all(len(line) <= fsi_fetch.CONTEXT_CHARS + 2 for part in parts for line in part.context)
 
 
 def test_quotes_are_checked_against_the_fetched_text() -> None:

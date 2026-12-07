@@ -32,8 +32,11 @@ truststore.inject_into_ssl()
 CONTACT_ENV = "FSI_LINKCHECK_CONTACT"
 DEFAULT_OUT = fsi_corpus.REPO / "scratch" / "fsi-kb"
 TIMEOUT_S = 180
-MAX_CHARS = 6000
+MAX_CHARS = 4000
+CONTEXT_CHARS = 220
 MIN_DOCUMENT_CHARS = 200
+PARAGRAPH_MARKER = re.compile(r"^(?:\(([0-9]{1,3}|[a-z]{1,5}|[A-Z]{1,3})\)|([0-9]{1,3})\.)\s")
+ROMAN = re.compile(r"^[ivxlc]+$")
 NOT_LAW = {"withdrawn", "not_enacted", "proposed", "repealed", "superseded"}
 SPARQL = "https://publications.europa.eu/webapi/rdf/sparql"
 SKIP_TAGS = {"script", "style", "nav", "header", "footer", "noscript", "aside", "svg"}
@@ -53,6 +56,12 @@ class Unit:
     heading: str
     text: str
     url: str
+
+
+@dataclass
+class Part:
+    context: list[str]
+    text: str
 
 
 @dataclass
@@ -528,30 +537,81 @@ ADAPTERS: dict[str, Callable[[Record, Cache], Fetched]] = {
 }
 
 
-def split_parts(text: str, limit: int = MAX_CHARS) -> list[str]:
-    parts: list[str] = []
+def classify_marker(label: str, numbered: bool, stack: list[tuple[str, str, str]]) -> str:
+    if numbered:
+        return "numbered"
+    if label.isdigit():
+        return "digit"
+    if label.isupper():
+        return "upper"
+    if ROMAN.match(label):
+        letters = [entry for entry in stack if entry[0] == "letter"]
+        if letters:
+            previous = letters[-1][1]
+            follows = len(label) == 1 and len(previous) == 1 and ord(label) - ord(previous) == 1
+            return "letter" if follows and stack[-1][0] == "letter" else "roman"
+        if len(label) > 1 or not stack:
+            return "roman"
+    return "letter"
+
+
+def outline(text: str) -> list[tuple[str, list[str], int | None]]:
+    stack: list[tuple[str, str, str]] = []
+    rows: list[tuple[str, list[str], int | None]] = []
+    for line in text.split("\n"):
+        match = PARAGRAPH_MARKER.match(line)
+        if match is None:
+            rows.append((line, [entry[2] for entry in stack], None))
+            continue
+        label = match.group(1) or match.group(2)
+        kind = classify_marker(label, bool(match.group(2)), stack)
+        kinds = [entry[0] for entry in stack]
+        if kind in kinds:
+            del stack[kinds.index(kind):]
+        rows.append((line, [entry[2] for entry in stack], len(stack)))
+        stack.append((kind, label, line))
+    return rows
+
+
+def cut_line(line: str, limit: int) -> list[str]:
+    pieces: list[str] = []
+    rest = line
+    while len(rest) > limit:
+        cut = max(rest.rfind(". ", 0, limit) + 1, rest.rfind(" ", 0, limit))
+        cut = cut if cut > limit // 2 else limit
+        pieces.append(rest[:cut].strip())
+        rest = rest[cut:].strip()
+    if rest:
+        pieces.append(rest)
+    return pieces
+
+
+def clip(line: str, limit: int = CONTEXT_CHARS) -> str:
+    if len(line) <= limit:
+        return line
+    cut = line.rfind(" ", 0, limit)
+    return line[:cut if cut > limit // 2 else limit].rstrip(" ,;:") + " …"
+
+
+def split_parts(text: str, limit: int = MAX_CHARS) -> list[Part]:
+    parts: list[Part] = []
     current: list[str] = []
+    context: list[str] = []
     size = 0
-    for paragraph in text.split("\n"):
-        pieces = [paragraph]
-        if len(paragraph) > limit:
-            pieces = []
-            rest = paragraph
-            while len(rest) > limit:
-                cut = max(rest.rfind(". ", 0, limit) + 1, rest.rfind(" ", 0, limit))
-                cut = cut if cut > limit // 2 else limit
-                pieces.append(rest[:cut].strip())
-                rest = rest[cut:].strip()
-            if rest:
-                pieces.append(rest)
-        for piece in pieces:
-            if current and size + len(piece) + 1 > limit:
-                parts.append("\n".join(current))
+    for line, ancestors, depth in outline(text):
+        pieces = cut_line(line, limit) if len(line) > limit else [line]
+        for number, piece in enumerate(pieces):
+            opens_paragraph = depth == 0 and number == 0 and size > limit // 3
+            if current and (size + len(piece) + 1 > limit or opens_paragraph):
+                parts.append(Part(context, "\n".join(current)))
                 current, size = [], 0
+            if not current:
+                inside = [line] if number and depth is not None else []
+                context = [clip(entry) for entry in ancestors + inside]
             current.append(piece)
             size += len(piece) + 1
     if current:
-        parts.append("\n".join(current))
+        parts.append(Part(context, "\n".join(current)))
     return parts
 
 
@@ -618,10 +678,12 @@ def documents_for(source: Record, fetched: Fetched, corpus: Corpus, manifest: fs
                 f"Text as of: {fetched.text_as_of}. Source: {unit.url}",
                 licence["attribution"],
             ]
+            if part.context:
+                header += ["", "This part falls under:", *part.context]
             name = f"{slug}-p{number:03d}.md" if len(parts) > 1 else f"{slug}.md"
             documents.append(Document(
                 key=f"normalized/{source['layer']}/{source['id']}/{name}",
-                text="\n".join(header) + "\n\n" + part + "\n",
+                text="\n".join(header) + "\n\n" + part.text + "\n",
                 metadata={
                     "citation": unit.citation,
                     "source": source["id"],
