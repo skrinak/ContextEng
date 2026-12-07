@@ -1,0 +1,4 @@
+description: An ingested source does not say how its text is fetched
+expect: fetch-missing
+delete:
+  - {source: fixture-cfr, path: [fetch]}

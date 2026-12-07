@@ -1,0 +1,4 @@
+description: Two sources share an id
+expect: duplicate-id
+set:
+  - {source: fixture-finra, path: [id], value: fixture-cfr}

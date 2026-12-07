@@ -2297,8 +2297,9 @@
       "topic": "digital-assets",
       "kind": "guidance",
       "link": {
-        "status": "ok",
-        "checked": "2026-09-18"
+        "status": "broken",
+        "checked": "2026-12-06",
+        "note": "Answers HTTP 200 with an empty press-release listing instead of the release (soft 404). Recorded as dead rather than guessed at."
       }
     },
     {
@@ -2639,42 +2640,51 @@
     },
     {
       "title": "FinCEN — Statutes and regulations (Bank Secrecy Act)",
-      "url": "https://www.fincen.gov/resources/statutes-regulations",
+      "url": "https://www.fincen.gov/resources/fincens-legal-authorities/",
       "authority": "fincen",
       "jurisdiction": "US",
       "topic": "aml",
       "kind": "portal",
       "link": {
         "status": "ok",
-        "checked": "2026-09-18",
-        "note": "Previously filed under Global."
-      }
+        "checked": "2026-12-06",
+        "note": "Previously filed under Global. FinCEN renamed the page to FinCEN's Legal Authorities; the old address now only redirects in the browser."
+      },
+      "replaces": [
+        "https://www.fincen.gov/resources/statutes-regulations"
+      ]
     },
     {
       "title": "FinCEN — Anti-Money Laundering Act of 2020",
-      "url": "https://www.fincen.gov/anti-money-laundering-act-2020",
+      "url": "https://www.fincen.gov/resources/statutes-and-regulations/anti-money-laundering-act-2020/",
       "authority": "fincen",
       "jurisdiction": "US",
       "topic": "aml",
       "kind": "portal",
       "link": {
         "status": "ok",
-        "checked": "2026-09-18",
-        "note": "Previously filed under Global."
-      }
+        "checked": "2026-12-06",
+        "note": "Previously filed under Global. The old address now only redirects in the browser."
+      },
+      "replaces": [
+        "https://www.fincen.gov/anti-money-laundering-act-2020"
+      ]
     },
     {
       "title": "FinCEN — Guidance on convertible virtual currencies (2019)",
-      "url": "https://www.fincen.gov/sites/default/files/2019-05/FinCEN%20Guidance%20CVC%20FINAL%20508.pdf",
+      "url": "https://www.fincen.gov/system/files/2019-05/FinCEN%20Guidance%20CVC%20FINAL%20508.pdf",
       "authority": "fincen",
       "jurisdiction": "US",
       "topic": "aml",
       "kind": "guidance",
       "link": {
         "status": "ok",
-        "checked": "2026-09-18",
-        "note": "Previously filed under Global."
-      }
+        "checked": "2026-12-06",
+        "note": "Previously filed under Global. The old address answered 404 on 2026-12-06; FinCEN moved its files."
+      },
+      "replaces": [
+        "https://www.fincen.gov/sites/default/files/2019-05/FinCEN%20Guidance%20CVC%20FINAL%20508.pdf"
+      ]
     },
     {
       "title": "FinCEN — Advisory on illicit activity involving convertible virtual currency (FIN-2019-A003)",
@@ -3257,9 +3267,9 @@
       }
     },
     "unmigrated_link_status": {
-      "ok": 75,
+      "ok": 74,
       "blocked": 28,
-      "broken": 0
+      "broken": 1
     },
     "obligations_without_control": []
   }

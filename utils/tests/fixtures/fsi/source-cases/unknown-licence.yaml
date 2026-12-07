@@ -1,0 +1,4 @@
+description: A source names a licence class the manifest does not define
+expect: dangling-ref
+set:
+  - {source: fixture-cfr, path: [licence], value: made-up}

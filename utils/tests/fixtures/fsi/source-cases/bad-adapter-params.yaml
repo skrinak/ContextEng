@@ -1,0 +1,4 @@
+description: A fetch names an adapter with parameters that adapter does not take
+expect: schema
+set:
+  - {source: fixture-cfr, path: [fetch], value: {adapter: ecfr, celex: 32014L0065}}

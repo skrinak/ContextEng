@@ -1,0 +1,4 @@
+description: Two sources answer one address, so which text stands behind it is undefined
+expect: address-claimed-twice
+set:
+  - {source: fixture-finra, path: [cites], value: ["https://www.finra.org/rules-guidance/rulebooks", "https://www.ecfr.gov/current/title-17/section-999.1"]}

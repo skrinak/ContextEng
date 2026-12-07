@@ -1,0 +1,33 @@
+licences:
+  us-federal:
+    name: Work of the United States Government
+    cleared: true
+    basis: 17 U.S.C. 105.
+    attribution: Text of a United States Government work, in the public domain.
+  sro-copyright:
+    name: Self-regulatory body's own copyright
+    cleared: false
+    basis: Terms of use not checked.
+sources:
+  - id: fixture-cfr
+    title: Fixture Rule (17 CFR part 999)
+    citation: 17 CFR
+    authority: sec
+    licence: us-federal
+    disposition: ingest
+    layer: primary
+    unit: section
+    fetch: {adapter: ecfr, title: 17, parts: ["999"]}
+    cites:
+      - https://www.ecfr.gov/current/title-17/section-999.1
+  - id: fixture-finra
+    title: FINRA — Rulebooks
+    citation: FINRA Rulebooks
+    authority: finra
+    licence: sro-copyright
+    disposition: pointer
+    layer: guidance
+    unit: document
+    reason: FINRA publishes its rulebook under its own terms, which have not been checked.
+    cites:
+      - https://www.finra.org/rules-guidance/rulebooks

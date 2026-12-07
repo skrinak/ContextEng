@@ -24,7 +24,7 @@ Machine-readable export: [`specs/fsi/export/corpus.json`](../specs/fsi/export/co
 | European Union | 1 | 4 | 4 | 28 |
 | United Kingdom | 0 | 0 | 0 | 5 |
 
-Unmigrated reference links at their last check: 75 resolved, 28 refused automated checks, and 0 were dead.
+Unmigrated reference links at their last check: 74 resolved, 28 refused automated checks, and 1 was dead.
 
 ## Instruments
 
@@ -114,7 +114,7 @@ These entries were carried over from the link list this file used to be. They ar
   <br>A Commission statement, not a rule amendment. The release gives its effective date as 2021-04-27. Whether it is still in effect was not checked.
 - [SEC Corporation Finance — TurnKey Jet no-action letter (2019)](https://www.sec.gov/divisions/corpfin/cf-noaction/2019/turnkey-jet-040219-2a1.htm)
 - [LabCFTC — A CFTC Primer on Virtual Currencies](https://www.cftc.gov/sites/default/files/idc/groups/public/documents/file/labcftc_primercurrencies100417.pdf)
-- [CFTC — Press release 8051-20 (digital asset derivatives)](https://www.cftc.gov/PressRoom/PressReleases/8051-20)
+- CFTC — Press release 8051-20 (digital asset derivatives) — **dead link** (last checked 2026-12-06)
 - [IRS — Notice 2014-21 (virtual currency)](https://www.irs.gov/irb/2014-16_IRB#NOT-2014-21)
 - [IRS — Revenue Ruling 2019-24 (hard forks)](https://www.irs.gov/irb/2019-44_IRB#REV-RUL-2019-24)
 - [IRS — Revenue Ruling 2023-14 (staking rewards)](https://www.irs.gov/irb/2023-33_IRB#REV-RUL-2023-14)
@@ -144,9 +144,9 @@ These entries were carried over from the link list this file used to be. They ar
 
 #### Anti-money laundering & sanctions
 
-- [FinCEN — Statutes and regulations (Bank Secrecy Act)](https://www.fincen.gov/resources/statutes-regulations)
-- [FinCEN — Anti-Money Laundering Act of 2020](https://www.fincen.gov/anti-money-laundering-act-2020)
-- [FinCEN — Guidance on convertible virtual currencies (2019)](https://www.fincen.gov/sites/default/files/2019-05/FinCEN%20Guidance%20CVC%20FINAL%20508.pdf)
+- [FinCEN — Statutes and regulations (Bank Secrecy Act)](https://www.fincen.gov/resources/fincens-legal-authorities/)
+- [FinCEN — Anti-Money Laundering Act of 2020](https://www.fincen.gov/resources/statutes-and-regulations/anti-money-laundering-act-2020/)
+- [FinCEN — Guidance on convertible virtual currencies (2019)](https://www.fincen.gov/system/files/2019-05/FinCEN%20Guidance%20CVC%20FINAL%20508.pdf)
 - [FinCEN — Advisory on illicit activity involving convertible virtual currency (FIN-2019-A003)](https://www.fincen.gov/system/files/advisory/2019-05-10/FinCEN%20Advisory%20CVC%20FINAL%20508.pdf)
 - [U.S. Treasury — Terrorism and Illicit Finance](https://home.treasury.gov/policy-issues/terrorism-and-illicit-finance)
 - [OFAC — Sanctions programs](https://ofac.treasury.gov/)

@@ -1,0 +1,113 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/skrinak/ContextEng/specs/fsi/schema/sources.schema.json",
+  "title": "Source manifest: where the text behind each cited address is fetched from, and whether it may be held",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["licences", "sources"],
+  "properties": {
+    "licences": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "cleared", "basis"],
+        "properties": {
+          "name": {"type": "string", "minLength": 1},
+          "cleared": {"type": "boolean"},
+          "basis": {"type": "string", "minLength": 1},
+          "attribution": {"type": "string", "minLength": 1}
+        }
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "title", "citation", "authority", "licence", "disposition", "layer", "unit", "cites"],
+        "properties": {
+          "id": {"$ref": "common.schema.json#/$defs/id"},
+          "title": {"type": "string", "minLength": 1},
+          "citation": {"type": "string", "minLength": 1},
+          "authority": {"$ref": "common.schema.json#/$defs/id"},
+          "licence": {"$ref": "common.schema.json#/$defs/id"},
+          "disposition": {"enum": ["ingest", "pointer"]},
+          "layer": {"enum": ["primary", "guidance"]},
+          "unit": {"enum": ["section", "article", "document"]},
+          "reason": {"type": "string", "minLength": 1},
+          "note": {"type": "string", "minLength": 1},
+          "cites": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"$ref": "common.schema.json#/$defs/url"}},
+          "fetch": {
+            "type": "object",
+            "required": ["adapter"],
+            "oneOf": [
+              {
+                "additionalProperties": false,
+                "required": ["adapter", "title", "parts"],
+                "properties": {
+                  "adapter": {"const": "ecfr"},
+                  "title": {"type": "integer", "minimum": 1, "maximum": 50},
+                  "parts": {"type": "array", "minItems": 1, "items": {"type": "string", "pattern": "^[0-9]+$"}},
+                  "sections": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}}
+                }
+              },
+              {
+                "additionalProperties": false,
+                "required": ["adapter", "edition", "title", "granule"],
+                "properties": {
+                  "adapter": {"const": "uscode"},
+                  "edition": {"type": "integer", "minimum": 2000},
+                  "title": {"type": "integer", "minimum": 1, "maximum": 54},
+                  "granule": {"type": "string", "pattern": "^[A-Za-z0-9-]+$"},
+                  "sections": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}}
+                }
+              },
+              {
+                "additionalProperties": false,
+                "required": ["adapter", "package"],
+                "properties": {
+                  "adapter": {"const": "govinfo"},
+                  "package": {"type": "string", "pattern": "^(PLAW|BILLS)-[0-9a-z]+$"}
+                }
+              },
+              {
+                "additionalProperties": false,
+                "required": ["adapter", "document"],
+                "properties": {
+                  "adapter": {"const": "federalregister"},
+                  "document": {"type": "string", "pattern": "^[0-9]{4}-[0-9]+$"}
+                }
+              },
+              {
+                "additionalProperties": false,
+                "required": ["adapter", "celex"],
+                "properties": {
+                  "adapter": {"const": "cellar"},
+                  "celex": {"type": "string", "pattern": "^3[0-9]{4}[RL][0-9]{4}$"}
+                }
+              },
+              {
+                "additionalProperties": false,
+                "required": ["adapter", "path"],
+                "properties": {
+                  "adapter": {"const": "uk-legislation"},
+                  "path": {"type": "string", "pattern": "^[a-z]+/[0-9]{4}/[0-9]+$"}
+                }
+              },
+              {
+                "additionalProperties": false,
+                "required": ["adapter", "url"],
+                "properties": {
+                  "adapter": {"enum": ["html", "pdf"]},
+                  "url": {"$ref": "common.schema.json#/$defs/url"},
+                  "anchor": {"type": "string", "minLength": 1}
+                }
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

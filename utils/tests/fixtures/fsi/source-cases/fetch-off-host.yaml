@@ -1,0 +1,4 @@
+description: Text is fetched from a host that is not the authority or an official publisher
+expect: fetch-off-host
+set:
+  - {source: fixture-cfr, path: [fetch], value: {adapter: html, url: "https://www.example-law-blog.com/fixture-rule"}}

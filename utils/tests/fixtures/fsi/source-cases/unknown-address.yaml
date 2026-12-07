@@ -1,0 +1,4 @@
+description: A source claims an address the corpus no longer cites
+expect: unknown-address
+set:
+  - {source: fixture-cfr, path: [cites], value: ["https://www.ecfr.gov/current/title-17/section-999.1", "https://www.ecfr.gov/current/title-17/section-999.2"]}

@@ -1,0 +1,4 @@
+description: A held-out source does not say why its text is absent
+expect: pointer-without-reason
+delete:
+  - {source: fixture-finra, path: [reason]}

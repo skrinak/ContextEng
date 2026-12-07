@@ -163,3 +163,19 @@ record was still open: the file held 76 links, not roughly 90.
   was done once, against text fetched on 2026-09-18. Records that mark a regulatory gap (the Consequences bullet
   on crypto) are not modelled yet. Expansion continues one cluster per change, in the order given above.
 
+## Outcome (2026-12-06)
+
+A fourth layer was added: `specs/fsi/sources.yaml`, the source manifest. It says where the text behind each
+cited address is fetched from, under which licence, and whether it may be held at all. `utils/fsi_fetch.py`
+reads it and builds a knowledge-base corpus of one document per citable section. The consumer is a shared
+Amazon Bedrock knowledge base in xact.ai.
+
+- **One item above is closed.** Quote verification against live sources is automated: the build fails unless
+  every obligation's quote is found verbatim in the text fetched for its source. On 2026-12-06, 31 of 34 were
+  found. The other 3 are FINRA Rule 4511, whose text is held out for licence.
+- **Unmigrated references gained text without gaining authority.** 85 sources are fetched and 22 are held as
+  pointers, but a fetched reference is still unmigrated: nothing in it has been read or turned into an
+  obligation. Its documents say "status not assessed". The next-cluster work is unchanged.
+- **The link list was already rotting.** Three FinCEN addresses had moved and one CFTC address had gone dead
+  in the eleven weeks since the first link check. A weekly link check reports HTTP status; it took fetching the
+  text to see that an address answering 200 no longer served its document.

@@ -1,0 +1,1468 @@
+licences:
+  us-federal:
+    name: Work of the United States Government
+    cleared: true
+    basis: '17 U.S.C. 105: copyright protection is not available for any work of the United States Government.'
+    attribution: Text of a United States Government work, in the public domain.
+  us-state-law:
+    name: Text of binding state law
+    cleared: true
+    basis: 'The government edicts doctrine: the text of binding law is not copyrightable (Georgia v. Public.Resource.Org, Inc., 2020). Covers the regulation''s text only.'
+    attribution: Text of a New York State regulation, from the Department of Financial Services' unofficial copy.
+  eu-law:
+    name: European Union legal text
+    cleared: true
+    basis: Commission Decision 2011/833/EU and the EUR-Lex legal notice permit reuse with acknowledgement of the source.
+    attribution: © European Union, https://eur-lex.europa.eu. Only the Official Journal of the European Union is authentic; consolidated texts are documentation tools.
+  uk-ogl:
+    name: Open Government Licence v3.0
+    cleared: true
+    basis: legislation.gov.uk publishes legislation under the Open Government Licence v3.0.
+    attribution: Contains public sector information licensed under the Open Government Licence v3.0.
+  sro-copyright:
+    name: Self-regulatory or standard-setting body's own copyright
+    cleared: false
+    basis: Terms of use not checked.
+  uk-regulator:
+    name: UK regulator's own terms
+    cleared: false
+    basis: Terms of use not checked.
+  commercial-host:
+    name: Commercially hosted text
+    cleared: false
+    basis: Host's terms of use not checked.
+  terms-unchecked:
+    name: Public body site content with unchecked terms
+    cleared: false
+    basis: Terms of reuse not checked.
+sources:
+  - id: cfpb-compliance-resources
+    title: CFPB — Compliance resources
+    citation: CFPB — Compliance resources
+    authority: cfpb
+    licence: us-federal
+    disposition: ingest
+    layer: guidance
+    unit: document
+    note: An open-ended site. Only this landing page is ingested until the owner nominates documents beneath it.
+    fetch:
+      adapter: html
+      url: https://www.consumerfinance.gov/compliance/compliance-resources/
+    cites:
+      - https://www.consumerfinance.gov/compliance/compliance-resources/
+  - id: cfpb-fair-credit-reporting-act-fcra
+    title: Fair Credit Reporting Act (FCRA)
+    citation: Fair Credit Reporting Act (FCRA)
+    authority: cfpb
+    licence: us-federal
+    disposition: ingest
+    layer: guidance
+    unit: document
+    fetch:
+      adapter: html
+      url: https://www.consumerfinance.gov/compliance/compliance-resources/other-applicable-requirements/fair-credit-reporting-act/
+    cites:
+      - https://www.consumerfinance.gov/compliance/compliance-resources/other-applicable-requirements/fair-credit-reporting-act/
+  - id: cfpb-final-rules
+    title: CFPB — Final rules
+    citation: CFPB — Final rules
+    authority: cfpb
+    licence: us-federal
+    disposition: ingest
+    layer: guidance
+    unit: document
+    note: An open-ended site. Only this landing page is ingested until the owner nominates documents beneath it.
+    fetch:
+      adapter: html
+      url: https://www.consumerfinance.gov/rules-policy/final-rules/
+    cites:
+      - https://www.consumerfinance.gov/rules-policy/final-rules/
+  - id: cfpb-regulation-b-equal-credit-opportunity-act
+    title: Regulation B (Equal Credit Opportunity Act)
+    citation: Regulation B (Equal Credit Opportunity Act)
+    authority: cfpb
+    licence: us-federal
+    disposition: ingest
+    layer: guidance
+    unit: document
+    fetch:
+      adapter: html
+      url: https://www.consumerfinance.gov/compliance/compliance-resources/other-applicable-requirements/equal-credit-opportunity-act/
+    cites:
+      - https://www.consumerfinance.gov/compliance/compliance-resources/other-applicable-requirements/equal-credit-opportunity-act/
+  - id: cfpb-regulations
+    title: CFPB — Regulations
+    citation: CFPB — Regulations
+    authority: cfpb
+    licence: us-federal
+    disposition: ingest
+    layer: guidance
+    unit: document
+    note: An open-ended site. Only this landing page is ingested until the owner nominates documents beneath it.
+    fetch:
+      adapter: html
+      url: https://www.consumerfinance.gov/policy-compliance/rulemaking/regulations/
+    cites:
+      - https://www.consumerfinance.gov/policy-compliance/rulemaking/regulations/
+  - id: cftc-a-cftc-primer-on-virtual-currencies
+    title: LabCFTC — A CFTC Primer on Virtual Currencies
+    citation: LabCFTC — A CFTC Primer on Virtual Currencies
+    authority: cftc
+    licence: us-federal
+    disposition: ingest
+    layer: guidance
+    unit: document
+    fetch:
+      adapter: pdf
+      url: https://www.cftc.gov/sites/default/files/idc/groups/public/documents/file/labcftc_primercurrencies100417.pdf
+    cites:
+      - https://www.cftc.gov/sites/default/files/idc/groups/public/documents/file/labcftc_primercurrencies100417.pdf
+  - id: cftc-press-release-8051-20-digital-asset-derivatives
+    title: CFTC — Press release 8051-20 (digital asset derivatives)
+    citation: CFTC — Press release 8051-20 (digital asset derivatives)
+    authority: cftc
+    licence: us-federal
+    disposition: pointer
+    layer: guidance
+    unit: document
+    reason: The address answers HTTP 200 but no longer serves the release; on 2026-12-06 it returned an empty press-release listing. The release's current address has not been found.
+    cites:
+      - https://www.cftc.gov/PressRoom/PressReleases/8051-20
+  - id: cftc-whistleblower-program
+    title: CFTC — Whistleblower Program
+    citation: CFTC — Whistleblower Program
+    authority: cftc
+    licence: us-federal
+    disposition: ingest
+    layer: guidance
+    unit: document
+    note: An open-ended site. Only this landing page is ingested until the owner nominates documents beneath it.
+    fetch:
+      adapter: html
+      url: https://www.cftc.gov/ConsumerProtection/WhistleblowerProgram/index.htm
+    cites:
+      - https://www.cftc.gov/ConsumerProtection/WhistleblowerProgram/index.htm
+  - id: eba-payment-services-and-electronic-money
+    title: EBA — Payment services and electronic money
+    citation: EBA — Payment services and electronic money
+    authority: eba
+    licence: terms-unchecked
+    disposition: pointer
+    layer: guidance
+    unit: document
+    reason: An EU agency site page, not legislation; the agency's reuse terms have not been checked.
+    cites:
+      - https://www.eba.europa.eu/regulation-and-policy/payment-services-and-electronic-money
+  - id: eba-single-rulebook
+    title: EBA — Single Rulebook
+    citation: EBA — Single Rulebook
+    authority: eba
+    licence: terms-unchecked
+    disposition: pointer
+    layer: guidance
+    unit: document
+    reason: An EU agency site page, not legislation; the agency's reuse terms have not been checked.
+    cites:
+      - https://www.eba.europa.eu/activities/single-rulebook
+  - id: ecb-banking-supervision
+    title: ECB — Banking Supervision
+    citation: ECB — Banking Supervision
+    authority: ecb
+    licence: terms-unchecked
+    disposition: pointer
+    layer: guidance
+    unit: document
+    reason: An EU agency site page, not legislation; the agency's reuse terms have not been checked.
+    cites:
+      - https://www.bankingsupervision.europa.eu/banking/html/index.en.html
+  - id: ecb-payments-markets
+    title: ECB — Payments & Markets
+    citation: ECB — Payments & Markets
+    authority: ecb
+    licence: terms-unchecked
+    disposition: pointer
+    layer: guidance
+    unit: document
+    reason: An EU agency site page, not legislation; the agency's reuse terms have not been checked.
+    cites:
+      - https://www.ecb.europa.eu/paym/html/index.en.html
+  - id: eiopa-regulation-and-policy
+    title: EIOPA — Regulation and policy
+    citation: EIOPA — Regulation and policy
+    authority: eiopa
+    licence: terms-unchecked
+    disposition: pointer
+    layer: guidance
+    unit: document
+    reason: An EU agency site page, not legislation; the agency's reuse terms have not been checked.
+    cites:
+      - https://www.eiopa.europa.eu/browse/regulation-and-policy_en
+  - id: esma-databases-and-registers
+    title: ESMA — Databases and registers
+    citation: ESMA — Databases and registers
+    authority: esma
+    licence: terms-unchecked
+    disposition: pointer
+    layer: guidance
+    unit: document
+    reason: An EU agency site page, not legislation; the agency's reuse terms have not been checked.
+    cites:
+      - https://www.esma.europa.eu/publications-and-data/databases-and-registers
+  - id: esma-digital-operational-resilience-act-dora
+    title: ESMA — Digital Operational Resilience Act (DORA)
+    citation: ESMA — Digital Operational Resilience Act (DORA)
+    authority: esma
+    licence: terms-unchecked
+    disposition: pointer
+    layer: guidance
+    unit: document
+    reason: An EU agency site page, not legislation; the agency's reuse terms have not been checked.
+    cites:
+      - https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/digital-operational-resilience-act-dora
+  - id: eu-ai-act
+    title: Regulation (EU) 2024/1689 (AI Act)
+    citation: Regulation (EU) 2024/1689 (AI Act)
+    authority: eu-legislature
+    licence: eu-law
+    disposition: ingest
+    layer: primary
+    unit: article
+    fetch:
+      adapter: cellar
+      celex: 32024R1689
+    cites:
+      - https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng
+  - id: eu-aifmd
+    title: Directive 2011/61/EU (AIFMD)
+    citation: Directive 2011/61/EU (AIFMD)
+    authority: eu-legislature
+    licence: eu-law
+    disposition: ingest
+    layer: primary
+    unit: article
+    fetch:
+      adapter: cellar
+      celex: 32011L0061
+    cites:
+      - https://eur-lex.europa.eu/eli/dir/2011/61/oj/eng
+  - id: eu-amld4
+    title: Directive (EU) 2015/849 (Fourth AML Directive)
+    citation: Directive (EU) 2015/849 (Fourth AML Directive)
+    authority: eu-legislature
+    licence: eu-law
+    disposition: ingest
+    layer: primary
+    unit: article
+    fetch:
+      adapter: cellar
+      celex: 32015L0849
+    cites:
+      - https://eur-lex.europa.eu/eli/dir/2015/849/oj/eng
+  - id: eu-amlr
+    title: Regulation (EU) 2024/1624 (AML Regulation)
+    citation: Regulation (EU) 2024/1624 (AML Regulation)
+    authority: eu-legislature
+    licence: eu-law
+    disposition: ingest
+    layer: primary
+    unit: article
+    fetch:
+      adapter: cellar
+      celex: 32024R1624
+    cites:
+      - https://eur-lex.europa.eu/eli/reg/2024/1624/oj/eng
+  - id: eu-crd
+    title: Directive 2013/36/EU (CRD)
+    citation: Directive 2013/36/EU (CRD)
+    authority: eu-legislature
+    licence: eu-law
+    disposition: ingest
+    layer: primary
+    unit: article
+    fetch:
+      adapter: cellar
+      celex: 32013L0036
+    cites:
+      - https://eur-lex.europa.eu/eli/dir/2013/36/oj/eng
+  - id: eu-crr
+    title: Regulation (EU) No 575/2013 (CRR)
+    citation: Regulation (EU) No 575/2013 (CRR)
+    authority: eu-legislature
+    licence: eu-law
+    disposition: ingest
+    layer: primary
+    unit: article
+    fetch:
+      adapter: cellar
+      celex: 32013R0575
+    cites:
+      - https://eur-lex.europa.eu/eli/reg/2013/575/oj/eng
+  - id: eu-csdr
+    title: Regulation (EU) No 909/2014 (CSDR)
+    citation: Regulation (EU) No 909/2014 (CSDR)
+    authority: eu-legislature
+    licence: eu-law
+    disposition: ingest
+    layer: primary
+    unit: article
+    fetch:
+      adapter: cellar
+      celex: 32014R0909
+    cites:
+      - https://eur-lex.europa.eu/eli/reg/2014/909/oj/eng
+  - id: eu-dora
+    title: Regulation (EU) 2022/2554 (DORA)
+    citation: Regulation (EU) 2022/2554 (DORA)
+    authority: eu-legislature
+    licence: eu-law
+    disposition: ingest
+    layer: primary
+    unit: article
+    fetch:
+      adapter: cellar
+      celex: 32022R2554
+    cites:
+      - https://eur-lex.europa.eu/eli/reg/2022/2554/oj
+  - id: eu-emir
+    title: Regulation (EU) No 648/2012 (EMIR)
+    citation: Regulation (EU) No 648/2012 (EMIR)
+    authority: eu-legislature
+    licence: eu-law
+    disposition: ingest
+    layer: primary
+    unit: article
+    fetch:
+      adapter: cellar
+      celex: 32012R0648
+    cites:
+      - https://eur-lex.europa.eu/eli/reg/2012/648/oj/eng
+  - id: eu-gdpr
+    title: Regulation (EU) 2016/679 (GDPR)
+    citation: Regulation (EU) 2016/679 (GDPR)
+    authority: eu-legislature
+    licence: eu-law
+    disposition: ingest
+    layer: primary
+    unit: article
+    fetch:
+      adapter: cellar
+      celex: 32016R0679
+    cites:
+      - https://eur-lex.europa.eu/eli/reg/2016/679/oj
+  - id: eu-idd
+    title: Directive (EU) 2016/97 (IDD)
+    citation: Directive (EU) 2016/97 (IDD)
+    authority: eu-legislature
+    licence: eu-law
+    disposition: ingest
+    layer: primary
+    unit: article
+    fetch:
+      adapter: cellar
+      celex: 32016L0097
+    cites:
+      - https://eur-lex.europa.eu/eli/dir/2016/97/oj/eng
+  - id: eu-mar
+    title: Regulation (EU) No 596/2014 (MAR)
+    citation: Regulation (EU) No 596/2014 (MAR)
+    authority: eu-legislature
+    licence: eu-law
+    disposition: ingest
+    layer: primary
+    unit: article
+    fetch:
+      adapter: cellar
+      celex: 32014R0596
+    cites:
+      - https://eur-lex.europa.eu/eli/reg/2014/596/oj/eng
+  - id: eu-mica
+    title: Regulation (EU) 2023/1114 (MiCA)
+    citation: Regulation (EU) 2023/1114 (MiCA)
+    authority: eu-legislature
+    licence: eu-law
+    disposition: ingest
+    layer: primary
+    unit: article
+    fetch:
+      adapter: cellar
+      celex: 32023R1114
+    cites:
+      - https://eur-lex.europa.eu/eli/reg/2023/1114/oj/eng
+  - id: eu-mifid2
+    title: Directive 2014/65/EU (MiFID II)
+    citation: Directive 2014/65/EU (MiFID II)
+    authority: eu-legislature
+    licence: eu-law
+    disposition: ingest
+    layer: primary
+    unit: article
+    fetch:
+      adapter: cellar
+      celex: 32014L0065
+    cites:
+      - https://eur-lex.europa.eu/eli/dir/2014/65/oj
+  - id: eu-mifid2-dr-2017-565
+    title: Commission Delegated Regulation (EU) 2017/565
+    citation: Commission Delegated Regulation (EU) 2017/565
+    authority: eu-legislature
+    licence: eu-law
+    disposition: ingest
+    layer: primary
+    unit: article
+    fetch:
+      adapter: cellar
+      celex: 32017R0565
+    cites:
+      - https://eur-lex.europa.eu/eli/reg_del/2017/565/oj
+  - id: eu-mifir
+    title: Regulation (EU) No 600/2014 (MiFIR)
+    citation: Regulation (EU) No 600/2014 (MiFIR)
+    authority: eu-legislature
+    licence: eu-law
+    disposition: ingest
+    layer: primary
+    unit: article
+    fetch:
+      adapter: cellar
+      celex: 32014R0600
+    cites:
+      - https://eur-lex.europa.eu/eli/reg/2014/600/oj
+      - https://eur-lex.europa.eu/eli/reg/2014/600/oj/eng
+  - id: eu-psd2
+    title: Directive (EU) 2015/2366 (PSD2)
+    citation: Directive (EU) 2015/2366 (PSD2)
+    authority: eu-legislature
+    licence: eu-law
+    disposition: ingest
+    layer: primary
+    unit: article
+    fetch:
+      adapter: cellar
+      celex: 32015L2366
+    cites:
+      - https://eur-lex.europa.eu/eli/dir/2015/2366/oj/eng
+  - id: eu-sfdr
+    title: Regulation (EU) 2019/2088 (SFDR)
+    citation: Regulation (EU) 2019/2088 (SFDR)
+    authority: eu-legislature
+    licence: eu-law
+    disposition: ingest
+    layer: primary
+    unit: article
+    fetch:
+      adapter: cellar
+      celex: 32019R2088
+    cites:
+      - https://eur-lex.europa.eu/eli/reg/2019/2088/oj/eng
+  - id: eu-sftr
+    title: Regulation (EU) 2015/2365 (SFTR)
+    citation: Regulation (EU) 2015/2365 (SFTR)
+    authority: eu-legislature
+    licence: eu-law
+    disposition: ingest
+    layer: primary
+    unit: article
+    fetch:
+      adapter: cellar
+      celex: 32015R2365
+    cites:
+      - https://eur-lex.europa.eu/eli/reg/2015/2365/oj/eng
+  - id: eu-solvency2
+    title: Directive 2009/138/EC (Solvency II)
+    citation: Directive 2009/138/EC (Solvency II)
+    authority: eu-legislature
+    licence: eu-law
+    disposition: ingest
+    layer: primary
+    unit: article
+    fetch:
+      adapter: cellar
+      celex: 32009L0138
+    cites:
+      - https://eur-lex.europa.eu/eli/dir/2009/138/oj/eng
+  - id: eu-ssr
+    title: Regulation (EU) No 236/2012 (Short Selling Regulation)
+    citation: Regulation (EU) No 236/2012 (Short Selling Regulation)
+    authority: eu-legislature
+    licence: eu-law
+    disposition: ingest
+    layer: primary
+    unit: article
+    fetch:
+      adapter: cellar
+      celex: 32012R0236
+    cites:
+      - https://eur-lex.europa.eu/eli/reg/2012/236/oj/eng
+  - id: eu-transparency
+    title: Directive 2004/109/EC (Transparency Directive)
+    citation: Directive 2004/109/EC (Transparency Directive)
+    authority: eu-legislature
+    licence: eu-law
+    disposition: ingest
+    layer: primary
+    unit: article
+    fetch:
+      adapter: cellar
+      celex: 32004L0109
+    cites:
+      - https://eur-lex.europa.eu/eli/dir/2004/109/oj/eng
+  - id: eu-ucits
+    title: Directive 2009/65/EC (UCITS)
+    citation: Directive 2009/65/EC (UCITS)
+    authority: eu-legislature
+    licence: eu-law
+    disposition: ingest
+    layer: primary
+    unit: article
+    fetch:
+      adapter: cellar
+      celex: 32009L0065
+    cites:
+      - https://eur-lex.europa.eu/eli/dir/2009/65/oj/eng
+  - id: fca-handbook
+    title: FCA Handbook
+    citation: FCA Handbook
+    authority: fca
+    licence: uk-regulator
+    disposition: pointer
+    layer: guidance
+    unit: document
+    reason: The FCA Handbook is published under the FCA's own terms, which have not been checked.
+    cites:
+      - https://handbook.fca.org.uk/
+  - id: fdic-consumer-assistance-topics
+    title: FDIC — Consumer assistance topics
+    citation: FDIC — Consumer assistance topics
+    authority: fdic
+    licence: us-federal
+    disposition: ingest
+    layer: guidance
+    unit: document
+    note: An open-ended site. Only this landing page is ingested until the owner nominates documents beneath it.
+    fetch:
+      adapter: html
+      url: https://www.fdic.gov/consumer-resource-center/consumer-assistance-topics
+    cites:
+      - https://www.fdic.gov/consumer-resource-center/consumer-assistance-topics
+  - id: fdic-regulations-examinations
+    title: FDIC — Regulations & Examinations
+    citation: FDIC — Regulations & Examinations
+    authority: fdic
+    licence: us-federal
+    disposition: ingest
+    layer: guidance
+    unit: document
+    note: An open-ended site. Only this landing page is ingested until the owner nominates documents beneath it.
+    fetch:
+      adapter: html
+      url: https://www.fdic.gov/resources/regulations/
+    cites:
+      - https://www.fdic.gov/resources/regulations/
+  - id: fdic-risk-management-manual-of-examination-policies
+    title: FDIC — Risk Management Manual of Examination Policies
+    citation: FDIC — Risk Management Manual of Examination Policies
+    authority: fdic
+    licence: us-federal
+    disposition: ingest
+    layer: guidance
+    unit: document
+    fetch:
+      adapter: html
+      url: https://www.fdic.gov/resources/supervision-and-examinations/examination-policies-manual/
+    cites:
+      - https://www.fdic.gov/resources/supervision-and-examinations/examination-policies-manual/
+  - id: fincen-advisory-fin-2019-a003
+    title: FinCEN — Advisory on illicit activity involving convertible virtual currency (FIN-2019-A003)
+    citation: FinCEN — Advisory on illicit activity involving convertible virtual currency (FIN-2019-A003)
+    authority: fincen
+    licence: us-federal
+    disposition: ingest
+    layer: guidance
+    unit: document
+    fetch:
+      adapter: pdf
+      url: https://www.fincen.gov/system/files/advisory/2019-05-10/FinCEN%20Advisory%20CVC%20FINAL%20508.pdf
+    cites:
+      - https://www.fincen.gov/system/files/advisory/2019-05-10/FinCEN%20Advisory%20CVC%20FINAL%20508.pdf
+  - id: fincen-anti-money-laundering-act-of-2020
+    title: FinCEN — Anti-Money Laundering Act of 2020
+    citation: FinCEN — Anti-Money Laundering Act of 2020
+    authority: fincen
+    licence: us-federal
+    disposition: ingest
+    layer: guidance
+    unit: document
+    note: An open-ended site. Only this landing page is ingested until the owner nominates documents beneath it.
+    fetch:
+      adapter: html
+      url: https://www.fincen.gov/resources/statutes-and-regulations/anti-money-laundering-act-2020/
+    cites:
+      - https://www.fincen.gov/resources/statutes-and-regulations/anti-money-laundering-act-2020/
+  - id: fincen-guidance-on-convertible-virtual-currencies-2019
+    title: FinCEN — Guidance on convertible virtual currencies (2019)
+    citation: FinCEN — Guidance on convertible virtual currencies (2019)
+    authority: fincen
+    licence: us-federal
+    disposition: ingest
+    layer: guidance
+    unit: document
+    fetch:
+      adapter: pdf
+      url: https://www.fincen.gov/system/files/2019-05/FinCEN%20Guidance%20CVC%20FINAL%20508.pdf
+    cites:
+      - https://www.fincen.gov/system/files/2019-05/FinCEN%20Guidance%20CVC%20FINAL%20508.pdf
+  - id: fincen-statutes-and-regulations-bank-secrecy-act
+    title: FinCEN — Statutes and regulations (Bank Secrecy Act)
+    citation: FinCEN — Statutes and regulations (Bank Secrecy Act)
+    authority: fincen
+    licence: us-federal
+    disposition: ingest
+    layer: guidance
+    unit: document
+    note: An open-ended site. Only this landing page is ingested until the owner nominates documents beneath it.
+    fetch:
+      adapter: html
+      url: https://www.fincen.gov/resources/fincens-legal-authorities/
+    cites:
+      - https://www.fincen.gov/resources/fincens-legal-authorities/
+  - id: finra-general-requirements-books-and-records
+    title: FINRA Rule 4511 — General Requirements (books and records)
+    citation: FINRA Rule 4511 — General Requirements (books and records)
+    authority: finra
+    licence: sro-copyright
+    disposition: pointer
+    layer: guidance
+    unit: document
+    reason: FINRA publishes its rulebook under its own copyright and terms of use, which have not been checked.
+    cites:
+      - https://www.finra.org/rules-guidance/rulebooks/finra-rules/4511
+  - id: finra-rulebooks
+    title: FINRA — Rulebooks
+    citation: FINRA — Rulebooks
+    authority: finra
+    licence: sro-copyright
+    disposition: pointer
+    layer: guidance
+    unit: document
+    reason: FINRA publishes its rulebook under its own copyright and terms of use, which have not been checked.
+    cites:
+      - https://www.finra.org/rules-guidance/rulebooks
+  - id: frb-complaints-about-banks
+    title: Federal Reserve Consumer Help — complaints about banks
+    citation: Federal Reserve Consumer Help — complaints about banks
+    authority: frb
+    licence: us-federal
+    disposition: ingest
+    layer: guidance
+    unit: document
+    note: An open-ended site. Only this landing page is ingested until the owner nominates documents beneath it.
+    fetch:
+      adapter: html
+      url: https://www.federalreserveconsumerhelp.gov/
+    cites:
+      - https://www.federalreserveconsumerhelp.gov/
+  - id: frb-money-and-payments-discussion-paper
+    title: Federal Reserve — Money and Payments, The U.S. Dollar in the Age of Digital Transformation (discussion paper)
+    citation: Federal Reserve — Money and Payments, The U.S. Dollar in the Age of Digital Transformation (discussion paper)
+    authority: frb
+    licence: us-federal
+    disposition: ingest
+    layer: guidance
+    unit: document
+    fetch:
+      adapter: html
+      url: https://www.federalreserve.gov/publications/money-and-payments-discussion-paper.htm
+    cites:
+      - https://www.federalreserve.gov/publications/money-and-payments-discussion-paper.htm
+  - id: frb-payment-systems
+    title: Federal Reserve — Payment Systems
+    citation: Federal Reserve — Payment Systems
+    authority: frb
+    licence: us-federal
+    disposition: ingest
+    layer: guidance
+    unit: document
+    note: An open-ended site. Only this landing page is ingested until the owner nominates documents beneath it.
+    fetch:
+      adapter: html
+      url: https://www.federalreserve.gov/paymentsystems.htm
+    cites:
+      - https://www.federalreserve.gov/paymentsystems.htm
+  - id: frb-reporting-forms
+    title: Federal Reserve — Reporting Forms
+    citation: Federal Reserve — Reporting Forms
+    authority: frb
+    licence: us-federal
+    disposition: ingest
+    layer: guidance
+    unit: document
+    note: An open-ended site. Only this landing page is ingested until the owner nominates documents beneath it.
+    fetch:
+      adapter: html
+      url: https://www.federalreserve.gov/apps/reportforms/
+    cites:
+      - https://www.federalreserve.gov/apps/reportforms/
+  - id: frb-stress-tests-capital-planning
+    title: Federal Reserve — Stress Tests & Capital Planning
+    citation: Federal Reserve — Stress Tests & Capital Planning
+    authority: frb
+    licence: us-federal
+    disposition: ingest
+    layer: guidance
+    unit: document
+    note: An open-ended site. Only this landing page is ingested until the owner nominates documents beneath it.
+    fetch:
+      adapter: html
+      url: https://www.federalreserve.gov/supervisionreg/stress-tests-capital-planning.htm
+    cites:
+      - https://www.federalreserve.gov/supervisionreg/stress-tests-capital-planning.htm
+  - id: frb-supervision-regulation
+    title: Federal Reserve — Supervision & Regulation
+    citation: Federal Reserve — Supervision & Regulation
+    authority: frb
+    licence: us-federal
+    disposition: ingest
+    layer: guidance
+    unit: document
+    note: An open-ended site. Only this landing page is ingested until the owner nominates documents beneath it.
+    fetch:
+      adapter: html
+      url: https://www.federalreserve.gov/supervisionreg.htm
+    cites:
+      - https://www.federalreserve.gov/supervisionreg.htm
+  - id: irs-notice-2014-21-virtual-currency
+    title: IRS — Notice 2014-21 (virtual currency)
+    citation: IRS — Notice 2014-21 (virtual currency)
+    authority: irs
+    licence: us-federal
+    disposition: ingest
+    layer: guidance
+    unit: document
+    fetch:
+      adapter: html
+      url: https://www.irs.gov/irb/2014-16_IRB
+      anchor: NOT-2014-21
+    cites:
+      - https://www.irs.gov/irb/2014-16_IRB#NOT-2014-21
+  - id: irs-revenue-ruling-2019-24-hard-forks
+    title: IRS — Revenue Ruling 2019-24 (hard forks)
+    citation: IRS — Revenue Ruling 2019-24 (hard forks)
+    authority: irs
+    licence: us-federal
+    disposition: ingest
+    layer: guidance
+    unit: document
+    fetch:
+      adapter: html
+      url: https://www.irs.gov/irb/2019-44_IRB
+      anchor: REV-RUL-2019-24
+    cites:
+      - https://www.irs.gov/irb/2019-44_IRB#REV-RUL-2019-24
+  - id: irs-revenue-ruling-2023-14-staking-rewards
+    title: IRS — Revenue Ruling 2023-14 (staking rewards)
+    citation: IRS — Revenue Ruling 2023-14 (staking rewards)
+    authority: irs
+    licence: us-federal
+    disposition: ingest
+    layer: guidance
+    unit: document
+    fetch:
+      adapter: html
+      url: https://www.irs.gov/irb/2023-33_IRB
+      anchor: REV-RUL-2023-14
+    cites:
+      - https://www.irs.gov/irb/2023-33_IRB#REV-RUL-2023-14
+  - id: msrb-rules
+    title: MSRB — Rules
+    citation: MSRB — Rules
+    authority: msrb
+    licence: sro-copyright
+    disposition: pointer
+    layer: guidance
+    unit: document
+    reason: The MSRB publishes its rulebook under its own copyright and terms of use, which have not been checked.
+    cites:
+      - https://www.msrb.org/Rules-and-Interpretations/MSRB-Rules
+  - id: naic-insurance-regulatory-information-system-iris
+    title: NAIC — Insurance Regulatory Information System (IRIS)
+    citation: NAIC — Insurance Regulatory Information System (IRIS)
+    authority: naic
+    licence: sro-copyright
+    disposition: pointer
+    layer: guidance
+    unit: document
+    reason: NAIC material is published under NAIC copyright, and the site refuses automated retrieval.
+    cites:
+      - https://content.naic.org/cipr-topics/insurance-regulatory-information-system-iris
+  - id: nist-cybersecurity-framework
+    title: NIST Cybersecurity Framework
+    citation: NIST Cybersecurity Framework
+    authority: nist
+    licence: us-federal
+    disposition: ingest
+    layer: guidance
+    unit: document
+    note: The cited address is a landing page; the publication itself is fetched.
+    fetch:
+      adapter: pdf
+      url: https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf
+    cites:
+      - https://www.nist.gov/cyberframework
+  - id: nist-sp-800-53-rev5
+    title: NIST SP 800-53 Rev. 5 — Security and Privacy Controls
+    citation: NIST SP 800-53 Rev. 5 — Security and Privacy Controls
+    authority: nist
+    licence: us-federal
+    disposition: ingest
+    layer: guidance
+    unit: document
+    note: The cited address is a landing page; the publication itself is fetched.
+    fetch:
+      adapter: pdf
+      url: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf
+    cites:
+      - https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final
+  - id: nydfs-bitlicense-regulation-23-nycrr-part-200
+    title: NY DFS — BitLicense regulation (23 NYCRR Part 200)
+    citation: NY DFS — BitLicense regulation (23 NYCRR Part 200)
+    authority: nydfs
+    licence: commercial-host
+    disposition: pointer
+    layer: guidance
+    unit: document
+    reason: The official New York compilation is hosted by a commercial publisher whose terms of use have not been checked.
+    cites:
+      - https://govt.westlaw.com/nycrr/Browse/Home/NewYork/UnofficialNewYorkCodesRulesandRegulations?guid=I7444ce80169611e594630000845b8d3e
+  - id: nydfs-cybersecurity-resource-center
+    title: NY DFS — Cybersecurity Resource Center
+    citation: NY DFS — Cybersecurity Resource Center
+    authority: nydfs
+    licence: terms-unchecked
+    disposition: pointer
+    layer: guidance
+    unit: document
+    reason: New York State site content other than the text of a regulation; its terms of reuse have not been checked.
+    cites:
+      - https://www.dfs.ny.gov/industry_guidance/cybersecurity
+  - id: nydfs-guidance-on-listing-virtual-currencies-industry-letter-2023
+    title: NY DFS — Guidance on listing virtual currencies (industry letter, 2023-11-15)
+    citation: NY DFS — Guidance on listing virtual currencies (industry letter, 2023-11-15)
+    authority: nydfs
+    licence: terms-unchecked
+    disposition: pointer
+    layer: guidance
+    unit: document
+    reason: New York State site content other than the text of a regulation; its terms of reuse have not been checked.
+    cites:
+      - https://www.dfs.ny.gov/industry_guidance/industry_letters/il20231115_listing_virtual_currencies
+  - id: nydfs-regulations-banking-and-insurance
+    title: NY DFS — Regulations (banking and insurance)
+    citation: NY DFS — Regulations (banking and insurance)
+    authority: nydfs
+    licence: terms-unchecked
+    disposition: pointer
+    layer: guidance
+    unit: document
+    reason: New York State site content other than the text of a regulation; its terms of reuse have not been checked.
+    cites:
+      - https://www.dfs.ny.gov/industry_guidance/regulations
+  - id: occ-bank-supervision
+    title: OCC — Bank Supervision
+    citation: OCC — Bank Supervision
+    authority: occ
+    licence: us-federal
+    disposition: ingest
+    layer: guidance
+    unit: document
+    note: An open-ended site. Only this landing page is ingested until the owner nominates documents beneath it.
+    fetch:
+      adapter: html
+      url: https://www.occ.treas.gov/topics/supervision-and-examination/index-supervision-and-examination.html
+    cites:
+      - https://www.occ.treas.gov/topics/supervision-and-examination/index-supervision-and-examination.html
+  - id: occ-bsa-aml-compliance
+    title: OCC — BSA/AML compliance
+    citation: OCC — BSA/AML compliance
+    authority: occ
+    licence: us-federal
+    disposition: ingest
+    layer: guidance
+    unit: document
+    note: An open-ended site. Only this landing page is ingested until the owner nominates documents beneath it.
+    fetch:
+      adapter: html
+      url: https://www.occ.gov/topics/supervision-and-examination/bsa/index-bsa.html
+    cites:
+      - https://www.occ.gov/topics/supervision-and-examination/bsa/index-bsa.html
+  - id: occ-capital-requirements
+    title: OCC — Capital Requirements
+    citation: OCC — Capital Requirements
+    authority: occ
+    licence: us-federal
+    disposition: ingest
+    layer: guidance
+    unit: document
+    note: An open-ended site. Only this landing page is ingested until the owner nominates documents beneath it.
+    fetch:
+      adapter: html
+      url: https://www.occ.treas.gov/topics/supervision-and-examination/capital/index-capital.html
+    cites:
+      - https://www.occ.treas.gov/topics/supervision-and-examination/capital/index-capital.html
+  - id: occ-news-release-2025-16
+    title: OCC — Clarifies bank authority to engage in certain cryptocurrency activities (2025)
+    citation: OCC — Clarifies bank authority to engage in certain cryptocurrency activities (2025)
+    authority: occ
+    licence: us-federal
+    disposition: ingest
+    layer: guidance
+    unit: document
+    fetch:
+      adapter: html
+      url: https://www.occ.gov/news-issuances/news-releases/2025/nr-occ-2025-16.html
+    cites:
+      - https://www.occ.gov/news-issuances/news-releases/2025/nr-occ-2025-16.html
+  - id: occ-news-release-2021-2
+    title: OCC — Federally chartered banks and thrifts may participate in independent node verification networks and use stablecoins for payment activities (2021)
+    citation: OCC — Federally chartered banks and thrifts may participate in independent node verification networks and use stablecoins for payment activities (2021)
+    authority: occ
+    licence: us-federal
+    disposition: ingest
+    layer: guidance
+    unit: document
+    fetch:
+      adapter: html
+      url: https://www.occ.gov/news-issuances/news-releases/2021/nr-occ-2021-2.html
+    cites:
+      - https://www.occ.gov/news-issuances/news-releases/2021/nr-occ-2021-2.html
+  - id: osha-whistleblower-protection-program
+    title: OSHA — Whistleblower Protection Program
+    citation: OSHA — Whistleblower Protection Program
+    authority: osha
+    licence: us-federal
+    disposition: pointer
+    layer: guidance
+    unit: document
+    reason: The site refused automated retrieval (HTTP 403 on 2026-12-06). It is a landing page, and no document beneath it has been nominated.
+    cites:
+      - https://www.whistleblowers.gov/
+  - id: pcaob-auditing-standards-applied-in-sox-section-404-audits
+    title: PCAOB — Auditing standards (applied in SOX Section 404 audits)
+    citation: PCAOB — Auditing standards (applied in SOX Section 404 audits)
+    authority: pcaob
+    licence: sro-copyright
+    disposition: pointer
+    layer: guidance
+    unit: document
+    reason: The PCAOB publishes its standards under its own copyright and terms of use, which have not been checked.
+    cites:
+      - https://pcaobus.org/oversight/standards
+  - id: pcaob-tips-and-referrals
+    title: PCAOB — Tips and referrals
+    citation: PCAOB — Tips and referrals
+    authority: pcaob
+    licence: sro-copyright
+    disposition: pointer
+    layer: guidance
+    unit: document
+    reason: The PCAOB publishes its standards under its own copyright and terms of use, which have not been checked.
+    cites:
+      - https://pcaobus.org/oversight/enforcement/tips-referrals
+  - id: pra-rulebook
+    title: PRA Rulebook
+    citation: PRA Rulebook
+    authority: pra
+    licence: uk-regulator
+    disposition: pointer
+    layer: guidance
+    unit: document
+    reason: The PRA Rulebook is published under Bank of England terms, which have not been checked.
+    cites:
+      - https://www.prarulebook.co.uk/
+  - id: sec-crypto-assets-enforcement
+    title: SEC — Crypto assets and emerging technology (Division of Enforcement)
+    citation: SEC — Crypto assets and emerging technology (Division of Enforcement)
+    authority: sec
+    licence: us-federal
+    disposition: ingest
+    layer: guidance
+    unit: document
+    note: An open-ended site. Only this landing page is ingested until the owner nominates documents beneath it.
+    fetch:
+      adapter: html
+      url: https://www.sec.gov/about/divisions-offices/division-enforcement/cyber-crypto-assets-emerging-technology
+    cites:
+      - https://www.sec.gov/about/divisions-offices/division-enforcement/cyber-crypto-assets-emerging-technology
+  - id: sec-release-34-90788-digital-asset-custody
+    title: SEC — Custody of Digital Asset Securities by Special Purpose Broker-Dealers (Release 34-90788)
+    citation: SEC — Custody of Digital Asset Securities by Special Purpose Broker-Dealers (Release 34-90788)
+    authority: sec
+    licence: us-federal
+    disposition: ingest
+    layer: guidance
+    unit: document
+    fetch:
+      adapter: pdf
+      url: https://www.sec.gov/files/rules/policy/2020/34-90788.pdf
+    cites:
+      - https://www.sec.gov/files/rules/policy/2020/34-90788.pdf
+  - id: sec-safeguarding-advisory-client-assets-release-ia-6240
+    title: SEC — Safeguarding Advisory Client Assets (Release IA-6240)
+    citation: SEC — Safeguarding Advisory Client Assets (Release IA-6240)
+    authority: sec
+    licence: us-federal
+    disposition: ingest
+    layer: guidance
+    unit: document
+    fetch:
+      adapter: pdf
+      url: https://www.sec.gov/files/rules/proposed/2023/ia-6240.pdf
+    cites:
+      - https://www.sec.gov/files/rules/proposed/2023/ia-6240.pdf
+  - id: sec-statutes-and-regulations
+    title: SEC — Statutes and Regulations
+    citation: SEC — Statutes and Regulations
+    authority: sec
+    licence: us-federal
+    disposition: ingest
+    layer: guidance
+    unit: document
+    note: An open-ended site. Only this landing page is ingested until the owner nominates documents beneath it.
+    fetch:
+      adapter: html
+      url: https://www.sec.gov/rules-regulations/statutes-regulations
+    cites:
+      - https://www.sec.gov/rules-regulations/statutes-regulations
+  - id: sec-turnkey-jet-no-action-letter-2019
+    title: SEC Corporation Finance — TurnKey Jet no-action letter (2019)
+    citation: SEC Corporation Finance — TurnKey Jet no-action letter (2019)
+    authority: sec
+    licence: us-federal
+    disposition: ingest
+    layer: guidance
+    unit: document
+    fetch:
+      adapter: html
+      url: https://www.sec.gov/divisions/corpfin/cf-noaction/2019/turnkey-jet-040219-2a1.htm
+    cites:
+      - https://www.sec.gov/divisions/corpfin/cf-noaction/2019/turnkey-jet-040219-2a1.htm
+  - id: sec-whistleblower-program
+    title: SEC — Whistleblower Program
+    citation: SEC — Whistleblower Program
+    authority: sec
+    licence: us-federal
+    disposition: ingest
+    layer: guidance
+    unit: document
+    note: An open-ended site. Only this landing page is ingested until the owner nominates documents beneath it.
+    fetch:
+      adapter: html
+      url: https://www.sec.gov/enforcement-litigation/whistleblower-program
+    cites:
+      - https://www.sec.gov/enforcement-litigation/whistleblower-program
+  - id: takeover-panel-the-takeover-code
+    title: The Takeover Code
+    citation: The Takeover Code
+    authority: takeover-panel
+    licence: uk-regulator
+    disposition: pointer
+    layer: guidance
+    unit: document
+    reason: The Takeover Code is published under the Panel's own copyright and terms, which have not been checked.
+    cites:
+      - https://www.thetakeoverpanel.org.uk/the-code
+  - id: treasury-sanctions-programs
+    title: OFAC — Sanctions programs
+    citation: OFAC — Sanctions programs
+    authority: treasury
+    licence: us-federal
+    disposition: ingest
+    layer: guidance
+    unit: document
+    note: An open-ended site. Only this landing page is ingested until the owner nominates documents beneath it.
+    fetch:
+      adapter: html
+      url: https://ofac.treasury.gov/
+    cites:
+      - https://ofac.treasury.gov/
+  - id: treasury-terrorism-and-illicit-finance
+    title: U.S. Treasury — Terrorism and Illicit Finance
+    citation: U.S. Treasury — Terrorism and Illicit Finance
+    authority: treasury
+    licence: us-federal
+    disposition: ingest
+    layer: guidance
+    unit: document
+    note: An open-ended site. Only this landing page is ingested until the owner nominates documents beneath it.
+    fetch:
+      adapter: html
+      url: https://home.treasury.gov/policy-issues/terrorism-and-illicit-finance
+    cites:
+      - https://home.treasury.gov/policy-issues/terrorism-and-illicit-finance
+  - id: uk-eur-2014-596
+    title: UK Market Abuse Regulation (assimilated Regulation (EU) No 596/2014)
+    citation: UK Market Abuse Regulation
+    authority: uk-parliament
+    licence: uk-ogl
+    disposition: ingest
+    layer: primary
+    unit: section
+    fetch:
+      adapter: uk-legislation
+      path: eur/2014/596
+    cites:
+      - https://www.legislation.gov.uk/eur/2014/596/contents
+  - id: uk-ukpga-2000-8
+    title: Financial Services and Markets Act 2000
+    citation: Financial Services and Markets Act 2000
+    authority: uk-parliament
+    licence: uk-ogl
+    disposition: ingest
+    layer: primary
+    unit: section
+    fetch:
+      adapter: uk-legislation
+      path: ukpga/2000/8
+    cites:
+      - https://www.legislation.gov.uk/ukpga/2000/8/contents
+  - id: us-bill-117-s4356
+    title: S. 4356, 117th Congress (Stablecoin TRUST Act, not enacted)
+    citation: S. 4356, 117th Congress
+    authority: us-congress
+    licence: us-federal
+    disposition: ingest
+    layer: primary
+    unit: section
+    note: Text as enacted or as introduced, not as later amended or codified.
+    fetch:
+      adapter: govinfo
+      package: BILLS-117s4356is
+    cites:
+      - https://www.congress.gov/bill/117th-congress/senate-bill/4356/text
+  - id: us-bill-118-hr4766
+    title: H.R. 4766, 118th Congress (Clarity for Payment Stablecoins Act, not enacted)
+    citation: H.R. 4766, 118th Congress
+    authority: us-congress
+    licence: us-federal
+    disposition: ingest
+    layer: primary
+    unit: section
+    note: Text as enacted or as introduced, not as later amended or codified.
+    fetch:
+      adapter: govinfo
+      package: BILLS-118hr4766rh
+    cites:
+      - https://www.congress.gov/bill/118th-congress/house-bill/4766
+  - id: us-cfr-12-1005
+    title: Regulation E (Electronic Fund Transfers, 12 CFR 1005)
+    citation: 12 CFR
+    authority: cfpb
+    licence: us-federal
+    disposition: ingest
+    layer: primary
+    unit: section
+    fetch:
+      adapter: ecfr
+      title: 12
+      parts:
+        - '1005'
+    cites:
+      - https://www.consumerfinance.gov/rules-policy/regulations/1005/
+  - id: us-cfr-12-1026
+    title: Regulation Z (Truth in Lending, 12 CFR 1026)
+    citation: 12 CFR
+    authority: cfpb
+    licence: us-federal
+    disposition: ingest
+    layer: primary
+    unit: section
+    fetch:
+      adapter: ecfr
+      title: 12
+      parts:
+        - '1026'
+    cites:
+      - https://www.consumerfinance.gov/rules-policy/regulations/1026/
+  - id: us-cfr-17-1-31
+    title: CFTC regulatory records; retention and production (17 CFR part 1, section 1.31)
+    citation: 17 CFR
+    authority: cftc
+    licence: us-federal
+    disposition: ingest
+    layer: primary
+    unit: section
+    fetch:
+      adapter: ecfr
+      title: 17
+      parts:
+        - '1'
+      sections:
+        - '1.31'
+    cites:
+      - https://www.ecfr.gov/current/title-17/section-1.31
+  - id: us-cfr-17-210-2-06
+    title: Regulation S-X, retention of audit and review records (17 CFR part 210, section 210.2-06)
+    citation: 17 CFR
+    authority: us-congress
+    licence: us-federal
+    disposition: ingest
+    layer: primary
+    unit: section
+    fetch:
+      adapter: ecfr
+      title: 17
+      parts:
+        - '210'
+      sections:
+        - 210.2-06
+    cites:
+      - https://www.ecfr.gov/current/title-17/section-210.2-06
+  - id: us-cfr-17-230
+    title: Securities Act rules (17 CFR part 230)
+    citation: 17 CFR
+    authority: sec
+    licence: us-federal
+    disposition: ingest
+    layer: primary
+    unit: section
+    fetch:
+      adapter: ecfr
+      title: 17
+      parts:
+        - '230'
+    cites:
+      - https://www.ecfr.gov/current/title-17/chapter-II/part-230
+  - id: us-cfr-17-240
+    title: Securities Exchange Act rules (17 CFR part 240)
+    citation: 17 CFR
+    authority: sec
+    licence: us-federal
+    disposition: ingest
+    layer: primary
+    unit: section
+    fetch:
+      adapter: ecfr
+      title: 17
+      parts:
+        - '240'
+    cites:
+      - https://www.ecfr.gov/current/title-17/section-240.17a-3
+      - https://www.ecfr.gov/current/title-17/section-240.17a-4
+      - https://www.ecfr.gov/current/title-17/chapter-II/part-240
+  - id: us-cfr-17-242
+    title: Regulations M, SHO, ATS, AC, NMS and SBSR (17 CFR part 242)
+    citation: 17 CFR
+    authority: sec
+    licence: us-federal
+    disposition: ingest
+    layer: primary
+    unit: section
+    fetch:
+      adapter: ecfr
+      title: 17
+      parts:
+        - '242'
+    cites:
+      - https://www.ecfr.gov/current/title-17/chapter-II/part-242
+  - id: us-cfr-17-270
+    title: Investment Company Act rules (17 CFR part 270)
+    citation: 17 CFR
+    authority: sec
+    licence: us-federal
+    disposition: ingest
+    layer: primary
+    unit: section
+    fetch:
+      adapter: ecfr
+      title: 17
+      parts:
+        - '270'
+    cites:
+      - https://www.ecfr.gov/current/title-17/chapter-II/part-270
+  - id: us-cfr-17-275
+    title: Investment Advisers Act rules (17 CFR part 275)
+    citation: 17 CFR
+    authority: sec
+    licence: us-federal
+    disposition: ingest
+    layer: primary
+    unit: section
+    fetch:
+      adapter: ecfr
+      title: 17
+      parts:
+        - '275'
+    cites:
+      - https://www.ecfr.gov/current/title-17/section-275.204-2
+      - https://www.ecfr.gov/current/title-17/chapter-II/part-275
+  - id: us-cfr-45-hipaa
+    title: HIPAA Privacy, Security and Breach Notification Rules (45 CFR parts 160 and 164)
+    citation: 45 CFR
+    authority: hhs
+    licence: us-federal
+    disposition: ingest
+    layer: primary
+    unit: section
+    note: hhs.gov refuses automated retrieval; the rules themselves are taken from the eCFR.
+    fetch:
+      adapter: ecfr
+      title: 45
+      parts:
+        - '160'
+        - '164'
+    cites:
+      - https://www.hhs.gov/hipaa/for-professionals/security/index.html
+      - https://www.hhs.gov/hipaa/for-professionals/privacy/index.html
+  - id: us-fr-2024-14004
+    title: IRS — Digital asset broker reporting final rule (Federal Register 2024-14004)
+    citation: 89 FR 56480 (T.D. 10000)
+    authority: irs
+    licence: us-federal
+    disposition: ingest
+    layer: primary
+    unit: document
+    fetch:
+      adapter: federalregister
+      document: 2024-14004
+    cites:
+      - https://www.federalregister.gov/documents/2024/07/09/2024-14004/gross-proceeds-and-basis-reporting-by-brokers-and-determination-of-amount-realized-and-basis-for
+  - id: us-ny-23-nycrr-500
+    title: NY DFS Cybersecurity Regulation (23 NYCRR Part 500), DFS's unofficial copy
+    citation: 23 NYCRR Part 500
+    authority: nydfs
+    licence: us-state-law
+    disposition: ingest
+    layer: primary
+    unit: document
+    fetch:
+      adapter: pdf
+      url: https://www.dfs.ny.gov/cybersecurity/23-NYCRR-Part-500
+    cites:
+      - https://www.dfs.ny.gov/cybersecurity/23-NYCRR-Part-500
+  - id: us-plaw-107-204-sox
+    title: Pub. L. 107-204 (Sarbanes-Oxley Act of 2002)
+    citation: Pub. L. 107-204
+    authority: us-congress
+    licence: us-federal
+    disposition: ingest
+    layer: primary
+    unit: section
+    note: Text as enacted or as introduced, not as later amended or codified.
+    fetch:
+      adapter: govinfo
+      package: PLAW-107publ204
+    cites:
+      - https://www.govinfo.gov/content/pkg/PLAW-107publ204/html/PLAW-107publ204.htm
+      - https://www.congress.gov/bill/107th-congress/house-bill/3763
+  - id: us-plaw-111-203-dodd-frank
+    title: Pub. L. 111-203 (Dodd-Frank Act)
+    citation: Pub. L. 111-203
+    authority: us-congress
+    licence: us-federal
+    disposition: ingest
+    layer: primary
+    unit: section
+    note: Text as enacted or as introduced, not as later amended or codified.
+    fetch:
+      adapter: govinfo
+      package: PLAW-111publ203
+    cites:
+      - https://www.congress.gov/bill/111th-congress/house-bill/4173
+  - id: us-plaw-119-27-genius
+    title: Pub. L. 119-27 (GENIUS Act)
+    citation: Pub. L. 119-27
+    authority: us-congress
+    licence: us-federal
+    disposition: ingest
+    layer: primary
+    unit: section
+    note: Text as enacted or as introduced, not as later amended or codified.
+    fetch:
+      adapter: govinfo
+      package: PLAW-119publ27
+    cites:
+      - https://www.govinfo.gov/content/pkg/PLAW-119publ27/html/PLAW-119publ27.htm
+  - id: us-usc-15-2a
+    title: Securities Act of 1933 (15 U.S.C. chapter 2A)
+    citation: 15 U.S.C.
+    authority: us-congress
+    licence: us-federal
+    disposition: ingest
+    layer: primary
+    unit: section
+    note: uscode.house.gov answers 404 to automated retrieval; the text is taken from the annual edition of the United States Code on govinfo.gov.
+    fetch:
+      adapter: uscode
+      edition: 2024
+      title: 15
+      granule: chap2A
+    cites:
+      - https://uscode.house.gov/view.xhtml?path=/prelim@title15/chapter2A&edition=prelim
+  - id: us-usc-15-2b
+    title: Securities Exchange Act of 1934 (15 U.S.C. chapter 2B)
+    citation: 15 U.S.C.
+    authority: us-congress
+    licence: us-federal
+    disposition: ingest
+    layer: primary
+    unit: section
+    note: uscode.house.gov answers 404 to automated retrieval; the text is taken from the annual edition of the United States Code on govinfo.gov.
+    fetch:
+      adapter: uscode
+      edition: 2024
+      title: 15
+      granule: chap2B
+    cites:
+      - https://uscode.house.gov/view.xhtml?path=/prelim@title15/chapter2B&edition=prelim
+      - https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title15-section78u-6&num=0&edition=prelim
+  - id: us-usc-15-2d-i
+    title: Investment Company Act of 1940 (15 U.S.C. chapter 2D, subchapter I)
+    citation: 15 U.S.C.
+    authority: us-congress
+    licence: us-federal
+    disposition: ingest
+    layer: primary
+    unit: section
+    note: uscode.house.gov answers 404 to automated retrieval; the text is taken from the annual edition of the United States Code on govinfo.gov.
+    fetch:
+      adapter: uscode
+      edition: 2024
+      title: 15
+      granule: chap2D-subchapI
+    cites:
+      - https://uscode.house.gov/view.xhtml?path=/prelim@title15/chapter2D/subchapter1&edition=prelim
+  - id: us-usc-15-2d-ii
+    title: Investment Advisers Act of 1940 (15 U.S.C. chapter 2D, subchapter II)
+    citation: 15 U.S.C.
+    authority: us-congress
+    licence: us-federal
+    disposition: ingest
+    layer: primary
+    unit: section
+    note: uscode.house.gov answers 404 to automated retrieval; the text is taken from the annual edition of the United States Code on govinfo.gov.
+    fetch:
+      adapter: uscode
+      edition: 2024
+      title: 15
+      granule: chap2D-subchapII
+    cites:
+      - https://uscode.house.gov/view.xhtml?path=/prelim@title15/chapter2D/subchapter2&edition=prelim
+  - id: us-usc-18-73-records
+    title: 18 U.S.C. 1519 and 1520 (destruction of records; audit workpapers)
+    citation: 18 U.S.C.
+    authority: us-congress
+    licence: us-federal
+    disposition: ingest
+    layer: primary
+    unit: section
+    note: uscode.house.gov answers 404 to automated retrieval; the text is taken from the annual edition of the United States Code on govinfo.gov.
+    fetch:
+      adapter: uscode
+      edition: 2024
+      title: 18
+      granule: partI-chap73
+      sections:
+        - '1519'
+        - '1520'
+    cites:
+      - https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title18-section1519&num=0&edition=prelim
+      - https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title18-section1520&num=0&edition=prelim

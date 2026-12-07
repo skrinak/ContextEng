@@ -1,0 +1,4 @@
+description: A pointer names a fetch, so text would be retrieved for a source that must not be held
+expect: pointer-fetches
+set:
+  - {source: fixture-finra, path: [fetch], value: {adapter: html, url: "https://www.finra.org/rules-guidance/rulebooks"}}

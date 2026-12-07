@@ -1,0 +1,5 @@
+description: Text under an uncleared licence is marked for ingestion
+expect: licence-not-cleared
+set:
+  - {source: fixture-finra, path: [disposition], value: ingest}
+  - {source: fixture-finra, path: [fetch], value: {adapter: html, url: "https://www.finra.org/rules-guidance/rulebooks"}}

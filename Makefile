@@ -8,6 +8,7 @@ help:
 	@echo "  make fsi-validate      Validate the FSI regulatory corpus in specs/fsi/"
 	@echo "  make fsi-render        Regenerate docs/FSIregulation.md, docs/regulations/ and the JSON export"
 	@echo "  make fsi-check         Validate, fail on generated-file drift, run the fixture suite"
+	@echo "  make fsi-fetch         Fetch and normalise the text behind every source into scratch/fsi-kb (network)"
 	@echo "  make fsi-links         Check every address the corpus cites (network)"
 	@echo "  make fsi-links-report  Same, and write a dated report to decisions/evals/"
 
@@ -40,8 +41,17 @@ fsi-render:
 .PHONY: fsi-check
 fsi-check:
 	$(FSI_RUN) utils/fsi_corpus.py
+	$(FSI_RUN) utils/fsi_sources.py
 	$(FSI_RUN) utils/fsi_render.py --check
-	uv run --no-project $(FSI_DEPS) --with pytest python3 -m pytest utils/tests/test_fsi_corpus.py -q
+	uv run --no-project $(FSI_DEPS) --with truststore --with pytest python3 -m pytest utils/tests/test_fsi_corpus.py utils/tests/test_fsi_sources.py utils/tests/test_fsi_fetch.py -q
+
+# Builds the knowledge-base corpus: one document per citable section, with a
+# metadata sidecar, plus manifest.json. Output is transient and lands in scratch/.
+# Fails if any source cannot be fetched or an obligation's quote is not found
+# verbatim in the text fetched for it.
+.PHONY: fsi-fetch
+fsi-fetch:
+	uv run --no-project $(FSI_DEPS) --with truststore --with 'pypdf>=5,<7' python3 utils/fsi_fetch.py
 
 .PHONY: fsi-links
 fsi-links:

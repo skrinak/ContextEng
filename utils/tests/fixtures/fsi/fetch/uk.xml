@@ -1,0 +1,13 @@
+<Legislation xmlns="http://www.legislation.gov.uk/namespaces/legislation" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dct="http://purl.org/dc/terms/">
+<dct:modified>2025-03-13</dct:modified>
+<Body>
+<P1group><Title>The general prohibition</Title>
+<P1 IdURI="http://www.legislation.gov.uk/id/ukpga/2999/1/section/19" DocumentURI="http://www.legislation.gov.uk/ukpga/2999/1/section/19"><Pnumber>19</Pnumber><P1para>
+<P2><Pnumber>1</Pnumber><P2para><Text>No person may carry on a regulated activity unless he is<CommentaryRef Ref="c1"/> authorised.</Text>
+<P3><Pnumber>a</Pnumber><P3para><Text>an authorised person; or</Text></P3para></P3></P2para></P2>
+<BlockAmendment><P1 IdURI="http://www.legislation.gov.uk/id/ukpga/2999/1/section/19/quoted"><Pnumber>19A</Pnumber><P1para><Text>Quoted amendment text that is not a provision of this Act.</Text></P1para></P1></BlockAmendment>
+</P1para></P1></P1group>
+<P1group><Title>Repealed</Title><P1 IdURI="http://www.legislation.gov.uk/id/ukpga/2999/1/section/20"><Pnumber>20</Pnumber><P1para><Text>. . . . .</Text></P1para></P1></P1group>
+</Body>
+<Schedules><Schedule><P1group><Title>Records</Title><P1 IdURI="http://www.legislation.gov.uk/id/ukpga/2999/1/schedule/1/paragraph/3"><Pnumber>3</Pnumber><P1para><Text>The register must be kept available for inspection.</Text></P1para></P1></P1group></Schedule></Schedules>
+</Legislation>

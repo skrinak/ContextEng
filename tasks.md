@@ -45,6 +45,17 @@ Tracking `decisions/2026-09-17 - Replacing FSIregulation.md with a validated cor
 - [x] The one dead reference repaired `[completed]` — the FinCEN advisory dated May 2020 in its address is FIN-2019-A003 of 9 May 2019, at a working address.
 - [x] These began as hand edits to `docs/FSIregulation.md` made on 2026-12-04, before the generated corpus was pulled. They were ported into `specs/fsi/` and the hand edits dropped. `make fsi-check` and `make check-links` pass.
 
+## Build the knowledge-base corpus from the FSI references (2026-12-06)
+
+Consumer and design: xact.ai `decisions/2026-12-06 - Regulatory Knowledge Base.md`. Uncommitted.
+
+- [x] Source manifest `[completed]` — `specs/fsi/sources.yaml`: the 139 cited addresses are 115 distinct pages, answered by 107 sources, each with a licence class and either a fetch or a reason it is held out. Schema, `utils/fsi_sources.py`, 12 failure-mode fixtures; runs inside `make fsi-check`.
+- [x] Fetch and normalise `[completed]` — `utils/fsi_fetch.py`, `make fsi-fetch`: eCFR, US Code and public laws on govinfo, Federal Register, EU Publications Office, legislation.gov.uk, HTML and PDF. 85 sources ingested, 22 held as pointers, 0 failed; 9,758 documents in `scratch/fsi-kb/`. 11 parser tests on fixtures.
+- [x] Quote verification against live sources is now automatic `[completed]` — the build fails unless each obligation's quote is found verbatim in the text fetched for it. 31 of 34 found; the 3 FINRA Rule 4511 obligations are held out with their source.
+- [x] Link rot found by the fetch, repaired `[completed]` — three FinCEN addresses had moved since 2026-09-18 (old addresses kept under `replaces`); CFTC press release 8051-20 answers 200 with an empty listing and is recorded `broken`; `whistleblowers.gov` refuses retrieval and is held as a pointer.
+- [ ] **User-owned:** check the terms of the 20 sources held out for licence (FINRA, MSRB, PCAOB, NAIC, FCA, PRA, Takeover Panel, Westlaw, NY DFS site pages, EU agency site pages) `[pending]`
+- [ ] **User-owned:** nominate documents beneath the open-ended portals; only their landing pages are ingested `[pending]`
+
 ## Open
 
 - [ ] `vision/` — not created. Nothing here is aspirational positioning yet, and an empty directory is a claim that isn't true `[pending]`
